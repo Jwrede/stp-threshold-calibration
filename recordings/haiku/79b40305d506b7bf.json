@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "card_not_working",
+  "confidence": "medium"
+ },
+ "cost_usd": 0.000193,
+ "input_tokens": 2,
+ "output_tokens": 79,
+ "duration_ms": 1199,
+ "wall_ms": 2270,
+ "attempts": 1,
+ "key": "79b40305d506b7bf",
+ "rep": 0,
+ "prompt_sha256": "fb15ceae2f99b77a44c8363a1f3e8c1e486333b345870786d390f5083f2794a2"
+}

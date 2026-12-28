@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "apple_pay_or_google_pay",
+  "confidence": "medium"
+ },
+ "cost_usd": 0.0036788999999999997,
+ "input_tokens": 2,
+ "output_tokens": 86,
+ "duration_ms": 1538,
+ "wall_ms": 2979,
+ "attempts": 1,
+ "key": "fef82a132ce989d0",
+ "rep": 0,
+ "prompt_sha256": "b3aaf57b13453913e7f134be5eb7c758a4bac0f9ab57aef6ccf89eeecf4063f6"
+}

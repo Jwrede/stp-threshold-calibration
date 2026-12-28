@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "top_up_by_bank_transfer_charge",
+  "confidence": "medium"
+ },
+ "cost_usd": 0.0002852,
+ "input_tokens": 2,
+ "output_tokens": 257,
+ "duration_ms": 1987,
+ "wall_ms": 3106,
+ "attempts": 1,
+ "key": "753e0b57c723116b",
+ "rep": 0,
+ "prompt_sha256": "703c90b140c42b4f2e5e52fac918644f60f7016c2d2485e28e4c743fd91acb3a"
+}

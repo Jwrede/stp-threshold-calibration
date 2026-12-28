@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "Refund_not_showing_up",
+  "confidence": "medium"
+ },
+ "cost_usd": 0.00026440000000000003,
+ "input_tokens": 2,
+ "output_tokens": 221,
+ "duration_ms": 1559,
+ "wall_ms": 2999,
+ "attempts": 1,
+ "key": "6dd314cb24edaf1a",
+ "rep": 1,
+ "prompt_sha256": "dd807729f2e880a2e3a520b26b49afb4490721648ce63a104521d47b1e56ef14"
+}

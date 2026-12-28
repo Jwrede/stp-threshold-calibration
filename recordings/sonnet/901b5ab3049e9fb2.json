@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "fiat_currency_support",
+  "confidence": "high"
+ },
+ "cost_usd": 0.0036129,
+ "input_tokens": 2,
+ "output_tokens": 81,
+ "duration_ms": 1308,
+ "wall_ms": 2534,
+ "attempts": 1,
+ "key": "901b5ab3049e9fb2",
+ "rep": 0,
+ "prompt_sha256": "bd253a06bfdb5e8544cc9825d8b02c8fe5a2ff4af87f08d9ae8a17d95071d6b9"
+}

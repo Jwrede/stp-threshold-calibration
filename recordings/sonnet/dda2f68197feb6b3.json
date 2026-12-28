@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "change_pin",
+  "confidence": "medium"
+ },
+ "cost_usd": 0.0035949,
+ "input_tokens": 2,
+ "output_tokens": 78,
+ "duration_ms": 1326,
+ "wall_ms": 2990,
+ "attempts": 1,
+ "key": "dda2f68197feb6b3",
+ "rep": 0,
+ "prompt_sha256": "b22a8b0bc08f0880b879a2d98d4321441ea3fdfd260a39b9e195581f65efdf54"
+}

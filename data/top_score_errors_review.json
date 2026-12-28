@@ -1,0 +1,82 @@
+{
+ "reviewer": "Claude (the model that built this repository), not a human and not the bank",
+ "scope": "the 15 known-process messages that policy haiku+sonnet routed with the top score (both models agree, Sonnet confidence high) to a process other than the Banking77 label",
+ "question": "Reading only the message, is the routed process at least as plausible as the label?",
+ "cases": [
+  {
+   "id": "m0017",
+   "routed_at_least_as_plausible": "yes",
+   "note": "'Someone stole my cards!' is about cards; the label says phone"
+  },
+  {
+   "id": "m0025",
+   "routed_at_least_as_plausible": "yes",
+   "note": "asks about extra costs of an ATM withdrawal; label is about the exchange rate"
+  },
+  {
+   "id": "m0026",
+   "routed_at_least_as_plausible": "yes",
+   "note": "wants money back from an unresponsive seller (request a refund); label says refund not showing up"
+  },
+  {
+   "id": "m0030",
+   "routed_at_least_as_plausible": "yes",
+   "note": "'How long does a UK transfer take?' is a timing question; label says balance not updated"
+  },
+  {
+   "id": "m0155",
+   "routed_at_least_as_plausible": "yes",
+   "note": "asks whether ATM withdrawals abroad have fees; label is about the exchange rate"
+  },
+  {
+   "id": "m0241",
+   "routed_at_least_as_plausible": "yes",
+   "note": "'What do i need to verify my id?' fits verify_my_identity; label says unable to verify"
+  },
+  {
+   "id": "m0278",
+   "routed_at_least_as_plausible": "yes",
+   "note": "'How long until my friend receives my transaction?' is a timing question; label says not received"
+  },
+  {
+   "id": "m0339",
+   "routed_at_least_as_plausible": "yes",
+   "note": "'how long do money transfers take?' is a timing question; label says not received"
+  },
+  {
+   "id": "m0372",
+   "routed_at_least_as_plausible": "yes",
+   "note": "an online purchase was declined (card payment); label says declined transfer"
+  },
+  {
+   "id": "m0452",
+   "routed_at_least_as_plausible": "yes",
+   "note": "'The card got declined ... to buy something online' is a card payment; label says declined transfer"
+  },
+  {
+   "id": "m0548",
+   "routed_at_least_as_plausible": "yes",
+   "note": "'How long can an EU transfer take?' is a timing question; label says pending transfer"
+  },
+  {
+   "id": "m0572",
+   "routed_at_least_as_plausible": "yes",
+   "note": "'The app wouldn't accept my top up' reads as a failed top-up; label says reverted"
+  },
+  {
+   "id": "m0679",
+   "routed_at_least_as_plausible": "yes",
+   "note": "'I am waiting for my card to arrive' fits card_arrival as well as card_delivery_estimate"
+  },
+  {
+   "id": "m0728",
+   "routed_at_least_as_plausible": "yes",
+   "note": "'The account transfer I was trying to do failed' fits failed_transfer; label says beneficiary not allowed"
+  },
+  {
+   "id": "m0801",
+   "routed_at_least_as_plausible": "yes",
+   "note": "repeated transfer failures fit failed_transfer as well as declined_transfer"
+  }
+ ]
+}

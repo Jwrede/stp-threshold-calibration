@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "cancel_transfer",
+  "confidence": "medium"
+ },
+ "cost_usd": 0.0036129,
+ "input_tokens": 2,
+ "output_tokens": 81,
+ "duration_ms": 1197,
+ "wall_ms": 2470,
+ "attempts": 1,
+ "key": "bfdc99e00607b8a8",
+ "rep": 0,
+ "prompt_sha256": "8f0654da318a0537a4242c199fedc21cea528e437c02f55b11ff22abae61fa73"
+}

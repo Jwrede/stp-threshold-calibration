@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "contactless_not_working",
+  "confidence": "high"
+ },
+ "cost_usd": 0.0036309000000000003,
+ "input_tokens": 2,
+ "output_tokens": 80,
+ "duration_ms": 1167,
+ "wall_ms": 2443,
+ "attempts": 1,
+ "key": "422d617343d30932",
+ "rep": 0,
+ "prompt_sha256": "51b43b3841441f7c42b9bbd085055abef5b72a488d2b47f6fd1ebcc2cfdd0763"
+}

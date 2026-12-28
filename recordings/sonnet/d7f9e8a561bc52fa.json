@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "balance_not_updated_after_cheque_or_cash_deposit",
+  "confidence": "high"
+ },
+ "cost_usd": 0.0038289,
+ "input_tokens": 2,
+ "output_tokens": 95,
+ "duration_ms": 1348,
+ "wall_ms": 2695,
+ "attempts": 1,
+ "key": "d7f9e8a561bc52fa",
+ "rep": 0,
+ "prompt_sha256": "a8be43efb650d97a76d4f1b8e49da1323f257c6ceda1f1380e0ce8d2db0d0cfa"
+}

@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "balance_not_updated_after_cheque_or_cash_deposit",
+  "confidence": "high"
+ },
+ "cost_usd": 0.0002034,
+ "input_tokens": 2,
+ "output_tokens": 95,
+ "duration_ms": 1306,
+ "wall_ms": 3104,
+ "attempts": 1,
+ "key": "c204bfcc673ea0e2",
+ "rep": 1,
+ "prompt_sha256": "d66c8c71f9cf59cc9ccb21a7b1c2f36dd4a1e4531373af6097e9ecf8ce6ba4a8"
+}

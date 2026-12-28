@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "lost_or_stolen_phone",
+  "confidence": "high"
+ },
+ "cost_usd": 0.0036829000000000002,
+ "input_tokens": 2,
+ "output_tokens": 84,
+ "duration_ms": 1402,
+ "wall_ms": 2724,
+ "attempts": 1,
+ "key": "c402d86d1aace814",
+ "rep": 0,
+ "prompt_sha256": "fbaf97cd8719d7eb2f7e1d4e7f35ee10f92035477cc065859954a4741f808a4f"
+}

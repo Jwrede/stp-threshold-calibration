@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "fiat_currency_support",
+  "confidence": "medium"
+ },
+ "cost_usd": 0.00017682,
+ "input_tokens": 2,
+ "output_tokens": 297,
+ "duration_ms": 1975,
+ "wall_ms": 3286,
+ "attempts": 1,
+ "key": "8a435b2060acf71f",
+ "rep": 1,
+ "prompt_sha256": "a7dea170bfada8b1688ca914c9cafd950ac4961733dc33aeccca601862c57c30"
+}

@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "Refund_not_showing_up",
+  "confidence": "high"
+ },
+ "cost_usd": 0.0036409,
+ "input_tokens": 2,
+ "output_tokens": 83,
+ "duration_ms": 1230,
+ "wall_ms": 2929,
+ "attempts": 1,
+ "key": "0114cecd33143db1",
+ "rep": 0,
+ "prompt_sha256": "322a53f0a980efa65f12f3968a4e6de6dd71eac38bec67d11c6837a1178c742c"
+}

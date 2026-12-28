@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "passcode_forgotten",
+  "confidence": "high"
+ },
+ "cost_usd": 0.0035889000000000003,
+ "input_tokens": 2,
+ "output_tokens": 81,
+ "duration_ms": 1266,
+ "wall_ms": 2493,
+ "attempts": 1,
+ "key": "dfd710c7eb2136d7",
+ "rep": 0,
+ "prompt_sha256": "2797ab4edc1629555a0c81fb670882b336514d350517d46f18464908eafaa7d8"
+}

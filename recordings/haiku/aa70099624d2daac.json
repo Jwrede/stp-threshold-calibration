@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "passcode_forgotten",
+  "confidence": "medium"
+ },
+ "cost_usd": 0.00013075,
+ "input_tokens": 2,
+ "output_tokens": 205,
+ "duration_ms": 1689,
+ "wall_ms": 2763,
+ "attempts": 1,
+ "key": "aa70099624d2daac",
+ "rep": 2,
+ "prompt_sha256": "59fcc1875240586396e64a3cae8dc435112e1a03e8768831f41aad8fdf825ebd"
+}

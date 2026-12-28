@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "balance_not_updated_after_bank_transfer",
+  "confidence": "medium"
+ },
+ "cost_usd": 0.00028690000000000003,
+ "input_tokens": 2,
+ "output_tokens": 264,
+ "duration_ms": 1797,
+ "wall_ms": 3094,
+ "attempts": 1,
+ "key": "ec1252c1a0da77be",
+ "rep": 2,
+ "prompt_sha256": "bd2d0c84caa06101d76b656446dd1f307bcebba2d98b5b0e58b208c069127816"
+}

@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "lost_or_stolen_card",
+  "confidence": "high"
+ },
+ "cost_usd": 0.000195,
+ "input_tokens": 2,
+ "output_tokens": 83,
+ "duration_ms": 1022,
+ "wall_ms": 2032,
+ "attempts": 1,
+ "key": "84831b47626244af",
+ "rep": 0,
+ "prompt_sha256": "0ca7fd984d23af2be8c53ff2c0260ebfb63a150ab5b6d179d2bff42a43f1a89b"
+}

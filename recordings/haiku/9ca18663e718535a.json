@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "contactless_not_working",
+  "confidence": "high"
+ },
+ "cost_usd": 0.0001951,
+ "input_tokens": 2,
+ "output_tokens": 80,
+ "duration_ms": 1041,
+ "wall_ms": 2116,
+ "attempts": 1,
+ "key": "9ca18663e718535a",
+ "rep": 1,
+ "prompt_sha256": "4b489dd53d4e2e6da2f3249a760125edcd0b3bcdfe058082661ac8899ba28d46"
+}

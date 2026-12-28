@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "top_up_by_bank_transfer_charge",
+  "confidence": "high"
+ },
+ "cost_usd": 0.0036749,
+ "input_tokens": 2,
+ "output_tokens": 88,
+ "duration_ms": 1199,
+ "wall_ms": 2445,
+ "attempts": 1,
+ "key": "745163c2b5895193",
+ "rep": 0,
+ "prompt_sha256": "d202d409a4ef657b7d07aa6ffa53ba46d6cc9488a8e513314870d3d33c2da424"
+}

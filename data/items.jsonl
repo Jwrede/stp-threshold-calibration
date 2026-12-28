@@ -1,0 +1,820 @@
+{"id": "m0001", "text": "What ATMs will accept this type of card?", "label": "atm_support", "source_intent": "atm_support", "pool": "known"}
+{"id": "m0002", "text": "I was at the store earlier and my virtual card didn't work. What's the solution for this problem?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0003", "text": "My transfer is still pending and I know the account numbers are correct.  Please help.", "label": "pending_transfer", "source_intent": "pending_transfer", "pool": "known"}
+{"id": "m0004", "text": "What is the transfer fee charge?", "label": "transfer_fee_charged", "source_intent": "transfer_fee_charged", "pool": "known"}
+{"id": "m0005", "text": "Do you have a top-up limit?", "label": "top_up_limits", "source_intent": "top_up_limits", "pool": "known"}
+{"id": "m0006", "text": "How do I become aware of where my funds come from?", "label": "verify_source_of_funds", "source_intent": "verify_source_of_funds", "pool": "known"}
+{"id": "m0007", "text": "How would I go about getting a second card?", "label": "getting_spare_card", "source_intent": "getting_spare_card", "pool": "known"}
+{"id": "m0008", "text": "i think someone is using my card to withdraw money. Someone stole my wallet. What can I do? it is urgent.", "label": "cash_withdrawal_not_recognised", "source_intent": "cash_withdrawal_not_recognised", "pool": "known"}
+{"id": "m0009", "text": "What are the limits to using disposable virtual cards?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0010", "text": "Is a SWIFT transfer okay?", "label": "top_up_by_bank_transfer_charge", "source_intent": "top_up_by_bank_transfer_charge", "pool": "known"}
+{"id": "m0011", "text": "What do I need to do to activate my new card?", "label": "activate_my_card", "source_intent": "activate_my_card", "pool": "known"}
+{"id": "m0012", "text": "I recently got charged twice from a restaurant that I was at this week and I would like for one of those payments to be removed from my account.", "label": "transaction_charged_twice", "source_intent": "transaction_charged_twice", "pool": "known"}
+{"id": "m0013", "text": "Can I change from one currency to another?", "label": "exchange_via_app", "source_intent": "exchange_via_app", "pool": "known"}
+{"id": "m0014", "text": "Where do I need to go in the app to enter my card info?", "label": "card_linking", "source_intent": "card_linking", "pool": "known"}
+{"id": "m0015", "text": "Transferring money in 2018 to another country shouldn't take this long. My transfer has been pending for too long. I verified my account details are correct.", "label": "pending_transfer", "source_intent": "pending_transfer", "pool": "known"}
+{"id": "m0016", "text": "I recently got a new place while I'm staying abroad and have been using this account to manage payments, but suddenly I am seeing fees increase. Where are these additional fees coming from?", "label": "transfer_fee_charged", "source_intent": "transfer_fee_charged", "pool": "known"}
+{"id": "m0017", "text": "Someone stole my cards!", "label": "lost_or_stolen_phone", "source_intent": "lost_or_stolen_phone", "pool": "known"}
+{"id": "m0018", "text": "How long do transfers need to come through? I sent some money to a friend, she needs it urgently, but seems it's still not there yet after a couple hours.", "label": "transfer_not_received_by_recipient", "source_intent": "transfer_not_received_by_recipient", "pool": "known"}
+{"id": "m0019", "text": "If I need to exchange currency is there an extra fee?", "label": "exchange_charge", "source_intent": "exchange_charge", "pool": "known"}
+{"id": "m0020", "text": "Can I exchange currencies?", "label": "fiat_currency_support", "source_intent": "fiat_currency_support", "pool": "known"}
+{"id": "m0021", "text": "What do I do if I think someone managed to get my card information?", "label": "compromised_card", "source_intent": "compromised_card", "pool": "known"}
+{"id": "m0022", "text": "Is my PIN located on my account somewhere?", "label": "get_physical_card", "source_intent": "get_physical_card", "pool": "known"}
+{"id": "m0023", "text": "I need my card quickly", "label": "card_delivery_estimate", "source_intent": "card_delivery_estimate", "pool": "known"}
+{"id": "m0024", "text": "Is their a fee for top ups?", "label": "top_up_by_card_charge", "source_intent": "top_up_by_card_charge", "pool": "known"}
+{"id": "m0025", "text": "Will there be additional costs of I make a withdrawal from a local ATM of British pounds? I need some cash to feel comfortable on the journey home", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_intent": "wrong_exchange_rate_for_cash_withdrawal", "pool": "known"}
+{"id": "m0026", "text": "I am waiting patiently for a week now for the seller to get back to me and there has been no response, could you please help me further with getting my money back.  Thank you.", "label": "Refund_not_showing_up", "source_intent": "Refund_not_showing_up", "pool": "known"}
+{"id": "m0027", "text": "I made a transaction this morning and would like to revert it.", "label": "cancel_transfer", "source_intent": "cancel_transfer", "pool": "known"}
+{"id": "m0028", "text": "What do I need to do to verify my identity?", "label": "verify_my_identity", "source_intent": "verify_my_identity", "pool": "known"}
+{"id": "m0029", "text": "Can I set up an automatic top-up for travel.", "label": "automatic_top_up", "source_intent": "automatic_top_up", "pool": "known"}
+{"id": "m0030", "text": "How long does a UK transfer take?", "label": "balance_not_updated_after_bank_transfer", "source_intent": "balance_not_updated_after_bank_transfer", "pool": "known"}
+{"id": "m0031", "text": "What should I do with my atm that got stuck?", "label": "card_swallowed", "source_intent": "card_swallowed", "pool": "known"}
+{"id": "m0032", "text": "Can I get some money exchanged?", "label": "exchange_via_app", "source_intent": "exchange_via_app", "pool": "known"}
+{"id": "m0033", "text": "Could you please activate my card", "label": "activate_my_card", "source_intent": "activate_my_card", "pool": "known"}
+{"id": "m0034", "text": "I've been charged more than once for the same transaction", "label": "transaction_charged_twice", "source_intent": "transaction_charged_twice", "pool": "known"}
+{"id": "m0035", "text": "I lost my password", "label": "passcode_forgotten", "source_intent": "passcode_forgotten", "pool": "known"}
+{"id": "m0036", "text": "What steps must I follow to get a Visa credit card?", "label": "visa_or_mastercard", "source_intent": "visa_or_mastercard", "pool": "known"}
+{"id": "m0037", "text": "My card got lost.", "label": "lost_or_stolen_card", "source_intent": "lost_or_stolen_card", "pool": "known"}
+{"id": "m0038", "text": "Do you know why my contactless won't work?", "label": "contactless_not_working", "source_intent": "contactless_not_working", "pool": "known"}
+{"id": "m0039", "text": "How do I pay by check?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0040", "text": "What are the fees of using an international card to add money?", "label": "top_up_by_card_charge", "source_intent": "top_up_by_card_charge", "pool": "known"}
+{"id": "m0041", "text": "My card stopped working when I use it", "label": "card_not_working", "source_intent": "card_not_working", "pool": "known"}
+{"id": "m0042", "text": "how do i get a virtual card?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0043", "text": "Since my card is about to expire, what do I do to get a new one?", "label": "card_about_to_expire", "source_intent": "card_about_to_expire", "pool": "known"}
+{"id": "m0044", "text": "My credit card cancelled a payment for a purchase.", "label": "reverted_card_payment?", "source_intent": "reverted_card_payment?", "pool": "known"}
+{"id": "m0045", "text": "Where does all this money come from though?", "label": "verify_source_of_funds", "source_intent": "verify_source_of_funds", "pool": "known"}
+{"id": "m0046", "text": "Why is it asking me to verify my identity", "label": "why_verify_identity", "source_intent": "why_verify_identity", "pool": "known"}
+{"id": "m0047", "text": "Can you explain disposable cards?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0048", "text": "It's been two weeks, why has the transaction for $1.00 not been reversed?", "label": "extra_charge_on_statement", "source_intent": "extra_charge_on_statement", "pool": "known"}
+{"id": "m0049", "text": "I desperately need to change my PIN, but I'm overseas on vacation right now. How can I do this?", "label": "change_pin", "source_intent": "change_pin", "pool": "known"}
+{"id": "m0050", "text": "I got my American Express in Apple Pay, why is top up not working?", "label": "apple_pay_or_google_pay", "source_intent": "apple_pay_or_google_pay", "pool": "known"}
+{"id": "m0051", "text": "How do I find my card PIN?", "label": "get_physical_card", "source_intent": "get_physical_card", "pool": "known"}
+{"id": "m0052", "text": "What places will accept my card?", "label": "card_acceptance", "source_intent": "card_acceptance", "pool": "known"}
+{"id": "m0053", "text": "I deposited cash this morning and I am still waiting", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_intent": "balance_not_updated_after_cheque_or_cash_deposit", "pool": "known"}
+{"id": "m0054", "text": "Where do I verify my identity?", "label": "verify_my_identity", "source_intent": "verify_my_identity", "pool": "known"}
+{"id": "m0055", "text": "Why did I have to pay extra because I paid with card?", "label": "card_payment_fee_charged", "source_intent": "card_payment_fee_charged", "pool": "known"}
+{"id": "m0056", "text": "Are there any extra hidden fees for exchanging currencies?", "label": "exchange_charge", "source_intent": "exchange_charge", "pool": "known"}
+{"id": "m0057", "text": "how to change name", "label": "edit_personal_details", "source_intent": "edit_personal_details", "pool": "known"}
+{"id": "m0058", "text": "What fiat currencies are supported for holding and exchange?", "label": "fiat_currency_support", "source_intent": "fiat_currency_support", "pool": "known"}
+{"id": "m0059", "text": "Can you tell me if my pop-up went through?", "label": "top_up_failed", "source_intent": "top_up_failed", "pool": "known"}
+{"id": "m0060", "text": "What options do I have in regards to payment?", "label": "supported_cards_and_currencies", "source_intent": "supported_cards_and_currencies", "pool": "known"}
+{"id": "m0061", "text": "I can not seem to make a successful transfer, can you tell me what I'm doing wrong?", "label": "failed_transfer", "source_intent": "failed_transfer", "pool": "known"}
+{"id": "m0062", "text": "Where can I get my card at?", "label": "order_physical_card", "source_intent": "order_physical_card", "pool": "known"}
+{"id": "m0063", "text": "What steps do I take to verify my identity?", "label": "verify_my_identity", "source_intent": "verify_my_identity", "pool": "known"}
+{"id": "m0064", "text": "Can I change the amount I made on a payment that I made to the payment is correct.", "label": "cancel_transfer", "source_intent": "cancel_transfer", "pool": "known"}
+{"id": "m0065", "text": "The expiration date of my card is approaching .", "label": "card_about_to_expire", "source_intent": "card_about_to_expire", "pool": "known"}
+{"id": "m0066", "text": "I topped up my account and even though it was confirmed at first, the money isn't there anymore! why did this happen, and where did my money go?", "label": "top_up_reverted", "source_intent": "top_up_reverted", "pool": "known"}
+{"id": "m0067", "text": "will i be able to open an account for my daughter", "label": "age_limit", "source_intent": "age_limit", "pool": "known"}
+{"id": "m0068", "text": "What's the right way to activate my card?", "label": "activate_my_card", "source_intent": "activate_my_card", "pool": "known"}
+{"id": "m0069", "text": "What do I need to verify my identity", "label": "verify_my_identity", "source_intent": "verify_my_identity", "pool": "known"}
+{"id": "m0070", "text": "Why did the disposable virtual card which I used to pay a gym subscription get denied?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0071", "text": "I believed crypto top up with something you offered. This does not seem to be working. The money has been removed from my account though so what's going on?", "label": "top_up_reverted", "source_intent": "top_up_reverted", "pool": "known"}
+{"id": "m0072", "text": "I moved.  Where do I update my details?", "label": "edit_personal_details", "source_intent": "edit_personal_details", "pool": "known"}
+{"id": "m0073", "text": "I bought something overseas and the wrong exchange rate is on my statement.", "label": "card_payment_wrong_exchange_rate", "source_intent": "card_payment_wrong_exchange_rate", "pool": "known"}
+{"id": "m0074", "text": "How do you get a virtual card?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0075", "text": "Do you have a list of countries you operate in?", "label": "country_support", "source_intent": "country_support", "pool": "known"}
+{"id": "m0076", "text": "Why was my payment reversed?", "label": "reverted_card_payment?", "source_intent": "reverted_card_payment?", "pool": "known"}
+{"id": "m0077", "text": "Will you accept my other card?", "label": "supported_cards_and_currencies", "source_intent": "supported_cards_and_currencies", "pool": "known"}
+{"id": "m0078", "text": "I'm having a problem with a money transfer.  I sent some money to a friend a couple of hours ago, and they haven't received it yet.  Why hasn't it gotten to them? How long do transfers need to go through?", "label": "transfer_not_received_by_recipient", "source_intent": "transfer_not_received_by_recipient", "pool": "known"}
+{"id": "m0079", "text": "Who else can top up my account", "label": "topping_up_by_card", "source_intent": "topping_up_by_card", "pool": "known"}
+{"id": "m0080", "text": "Can you let me know if Visa is among the card scheme assignments?", "label": "visa_or_mastercard", "source_intent": "visa_or_mastercard", "pool": "known"}
+{"id": "m0081", "text": "Please delete my account, this company is not working for me!", "label": "terminate_account", "source_intent": "terminate_account", "pool": "known"}
+{"id": "m0082", "text": "Why did I need to verfiy my identity?", "label": "why_verify_identity", "source_intent": "why_verify_identity", "pool": "known"}
+{"id": "m0083", "text": "What is the cost for an exchange fee?", "label": "exchange_charge", "source_intent": "exchange_charge", "pool": "known"}
+{"id": "m0084", "text": "I show another charge on my card from when I used it, why?", "label": "card_payment_fee_charged", "source_intent": "card_payment_fee_charged", "pool": "known"}
+{"id": "m0085", "text": "What kind of foreign exchange rate will I get when I exchange my money?", "label": "exchange_rate", "source_intent": "exchange_rate", "pool": "known"}
+{"id": "m0086", "text": "I need to update my current address", "label": "edit_personal_details", "source_intent": "edit_personal_details", "pool": "known"}
+{"id": "m0087", "text": "reason i need to verify top up", "label": "verify_top_up", "source_intent": "verify_top_up", "pool": "known"}
+{"id": "m0088", "text": "My card is being used online to make a bunch of purchases! Someone else is using it fraudulently. Can you help me freeze it?", "label": "compromised_card", "source_intent": "compromised_card", "pool": "known"}
+{"id": "m0089", "text": "Why is it taking so long for my cash withdrawal to no longer show as pending?", "label": "pending_cash_withdrawal", "source_intent": "pending_cash_withdrawal", "pool": "known"}
+{"id": "m0090", "text": "Can you top-up a card with a cheque?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0091", "text": "Can I see that history on my funds and where they came from?", "label": "verify_source_of_funds", "source_intent": "verify_source_of_funds", "pool": "known"}
+{"id": "m0092", "text": "Help!  I can't find my card.", "label": "lost_or_stolen_card", "source_intent": "lost_or_stolen_card", "pool": "known"}
+{"id": "m0093", "text": "how can i change my details", "label": "edit_personal_details", "source_intent": "edit_personal_details", "pool": "known"}
+{"id": "m0094", "text": "My card stopped working", "label": "card_not_working", "source_intent": "card_not_working", "pool": "known"}
+{"id": "m0095", "text": "I'd rather get a Mastercard", "label": "visa_or_mastercard", "source_intent": "visa_or_mastercard", "pool": "known"}
+{"id": "m0096", "text": "There is a fee I don't recognize on my statement.", "label": "extra_charge_on_statement", "source_intent": "extra_charge_on_statement", "pool": "known"}
+{"id": "m0097", "text": "My payments from my virtual card keep getting rejected.", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0098", "text": "Is my country supported", "label": "country_support", "source_intent": "country_support", "pool": "known"}
+{"id": "m0099", "text": "I was double charged, and the second charge is showing as \"pending\". How long will it be before I get my money back once the second charge has been refunded?", "label": "pending_card_payment", "source_intent": "pending_card_payment", "pool": "known"}
+{"id": "m0100", "text": "Can I have it add money at certain time intervals when I travel?", "label": "automatic_top_up", "source_intent": "automatic_top_up", "pool": "known"}
+{"id": "m0101", "text": "If my card is about to expire, do I need to order a new one?", "label": "card_about_to_expire", "source_intent": "card_about_to_expire", "pool": "known"}
+{"id": "m0102", "text": "Why could my transfer have been declined?", "label": "declined_transfer", "source_intent": "declined_transfer", "pool": "known"}
+{"id": "m0103", "text": "Will I be able to get a disposable virtual card as well?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0104", "text": "What are the cards and currencies that are supported?", "label": "supported_cards_and_currencies", "source_intent": "supported_cards_and_currencies", "pool": "known"}
+{"id": "m0105", "text": "Is it possible to top up with cash? If so how do I do it?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0106", "text": "Can I create a disposable virtual card?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0107", "text": "I ordered a card but it has not arrived. Help please!", "label": "card_arrival", "source_intent": "card_arrival", "pool": "known"}
+{"id": "m0108", "text": "Can you explain the virtual cards limit?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0109", "text": "I checked my account today and it said I was out of money. How do I transfer money into my account?", "label": "transfer_into_account", "source_intent": "transfer_into_account", "pool": "known"}
+{"id": "m0110", "text": "I'm not certain, but someone may be using my card.", "label": "compromised_card", "source_intent": "compromised_card", "pool": "known"}
+{"id": "m0111", "text": "Can I link an existing card?", "label": "card_linking", "source_intent": "card_linking", "pool": "known"}
+{"id": "m0112", "text": "How do I get rid of my account ASAP?", "label": "terminate_account", "source_intent": "terminate_account", "pool": "known"}
+{"id": "m0113", "text": "Can I still use the app if I switched phones?", "label": "lost_or_stolen_phone", "source_intent": "lost_or_stolen_phone", "pool": "known"}
+{"id": "m0114", "text": "I'd like to make a new PIN selection.", "label": "change_pin", "source_intent": "change_pin", "pool": "known"}
+{"id": "m0115", "text": "Can friends add to my account", "label": "topping_up_by_card", "source_intent": "topping_up_by_card", "pool": "known"}
+{"id": "m0116", "text": "How can I fix a problem where my virtual card is rejected?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0117", "text": "I would like to apply for a visa card.", "label": "visa_or_mastercard", "source_intent": "visa_or_mastercard", "pool": "known"}
+{"id": "m0118", "text": "Is there an age limit?", "label": "age_limit", "source_intent": "age_limit", "pool": "known"}
+{"id": "m0119", "text": "someone stole my money", "label": "direct_debit_payment_not_recognised", "source_intent": "direct_debit_payment_not_recognised", "pool": "known"}
+{"id": "m0120", "text": "So, I tried topping up my card for the today. Unfortunately, it failed. A couple of days back I used it and it works fine. Can you double check and tell me what's going on?", "label": "top_up_failed", "source_intent": "top_up_failed", "pool": "known"}
+{"id": "m0121", "text": "Which ATM's accept my card?", "label": "atm_support", "source_intent": "atm_support", "pool": "known"}
+{"id": "m0122", "text": "Atm took my card", "label": "card_swallowed", "source_intent": "card_swallowed", "pool": "known"}
+{"id": "m0123", "text": "I cannot find my credit card.", "label": "lost_or_stolen_card", "source_intent": "lost_or_stolen_card", "pool": "known"}
+{"id": "m0124", "text": "Which forms of currency are accepted?", "label": "supported_cards_and_currencies", "source_intent": "supported_cards_and_currencies", "pool": "known"}
+{"id": "m0125", "text": "Is it possible to edit my personal details on the app?", "label": "edit_personal_details", "source_intent": "edit_personal_details", "pool": "known"}
+{"id": "m0126", "text": "Where do you deliver cards by mail?", "label": "order_physical_card", "source_intent": "order_physical_card", "pool": "known"}
+{"id": "m0127", "text": "This Direct Debit payment may not be right.", "label": "direct_debit_payment_not_recognised", "source_intent": "direct_debit_payment_not_recognised", "pool": "known"}
+{"id": "m0128", "text": "Is there a charge for topping up by transfer?", "label": "top_up_by_bank_transfer_charge", "source_intent": "top_up_by_bank_transfer_charge", "pool": "known"}
+{"id": "m0129", "text": "My virtual card isn't working. What do I do?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0130", "text": "Why isn't my contactless not working?", "label": "contactless_not_working", "source_intent": "contactless_not_working", "pool": "known"}
+{"id": "m0131", "text": "How old do you have to be to get an account?", "label": "age_limit", "source_intent": "age_limit", "pool": "known"}
+{"id": "m0132", "text": "what is my card PIN", "label": "get_physical_card", "source_intent": "get_physical_card", "pool": "known"}
+{"id": "m0133", "text": "How can I tell what the limit is to top-ups?", "label": "top_up_limits", "source_intent": "top_up_limits", "pool": "known"}
+{"id": "m0134", "text": "The service of this company sucks, I need to terminate my account.", "label": "terminate_account", "source_intent": "terminate_account", "pool": "known"}
+{"id": "m0135", "text": "i tried to withdraw money from an atm and i was declined on front of my friends. Why did this happen?", "label": "declined_cash_withdrawal", "source_intent": "declined_cash_withdrawal", "pool": "known"}
+{"id": "m0136", "text": "Tell me how many transactions I can do with a disposable card.", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0137", "text": "I tried verifying my ID, but it won't let me.", "label": "unable_to_verify_identity", "source_intent": "unable_to_verify_identity", "pool": "known"}
+{"id": "m0138", "text": "What are the top up charges for US cards?", "label": "top_up_by_card_charge", "source_intent": "top_up_by_card_charge", "pool": "known"}
+{"id": "m0139", "text": "How do I use the app if I don't have my phone with me?", "label": "lost_or_stolen_phone", "source_intent": "lost_or_stolen_phone", "pool": "known"}
+{"id": "m0140", "text": "The right amount of cash was not sent to me.", "label": "wrong_amount_of_cash_received", "source_intent": "wrong_amount_of_cash_received", "pool": "known"}
+{"id": "m0141", "text": "Why can't I transfer to a beneficiary?", "label": "beneficiary_not_allowed", "source_intent": "beneficiary_not_allowed", "pool": "known"}
+{"id": "m0142", "text": "What can I do to verify my identity?", "label": "verify_my_identity", "source_intent": "verify_my_identity", "pool": "known"}
+{"id": "m0143", "text": "What is the fastest that I can make a transfer?", "label": "transfer_timing", "source_intent": "transfer_timing", "pool": "known"}
+{"id": "m0144", "text": "I have a transaction that shows several times", "label": "transaction_charged_twice", "source_intent": "transaction_charged_twice", "pool": "known"}
+{"id": "m0145", "text": "Can I top up with a cheque?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0146", "text": "Why hasn't my recipient received their money?", "label": "transfer_not_received_by_recipient", "source_intent": "transfer_not_received_by_recipient", "pool": "known"}
+{"id": "m0147", "text": "How many virtual cards do I get?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0148", "text": "Where can I use this card at an ATM?", "label": "atm_support", "source_intent": "atm_support", "pool": "known"}
+{"id": "m0149", "text": "The cash withdrawal exchange rate is not correct.", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_intent": "wrong_exchange_rate_for_cash_withdrawal", "pool": "known"}
+{"id": "m0150", "text": "There's a Direct Debit payment in my account that I didn't make", "label": "direct_debit_payment_not_recognised", "source_intent": "direct_debit_payment_not_recognised", "pool": "known"}
+{"id": "m0151", "text": "app doesnt think its me", "label": "unable_to_verify_identity", "source_intent": "unable_to_verify_identity", "pool": "known"}
+{"id": "m0152", "text": "I need to change my PIN. Can I do that at a cash machine?", "label": "change_pin", "source_intent": "change_pin", "pool": "known"}
+{"id": "m0153", "text": "I sent a cheque  a few days ago and nothing has happened to my account yet. Can you please check on this for me?", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_intent": "balance_not_updated_after_cheque_or_cash_deposit", "pool": "known"}
+{"id": "m0154", "text": "Are there extra charges for exchanging currency?", "label": "exchange_charge", "source_intent": "exchange_charge", "pool": "known"}
+{"id": "m0155", "text": "Can I make a withdraw if I am out of country from with out any fees at an ATM?", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_intent": "wrong_exchange_rate_for_cash_withdrawal", "pool": "known"}
+{"id": "m0156", "text": "Is my card usable anywhere?", "label": "card_acceptance", "source_intent": "card_acceptance", "pool": "known"}
+{"id": "m0157", "text": "Why does my top up say still pending when I used my card to do it.", "label": "pending_top_up", "source_intent": "pending_top_up", "pool": "known"}
+{"id": "m0158", "text": "What is the minimum age?", "label": "age_limit", "source_intent": "age_limit", "pool": "known"}
+{"id": "m0159", "text": "It looks like I was charged a withdrawal fee for going to my ATM. Why is that because I haven't been charged previously for doing so?", "label": "cash_withdrawal_charge", "source_intent": "cash_withdrawal_charge", "pool": "known"}
+{"id": "m0160", "text": "I have tried to use my card several times and it does not work.", "label": "card_not_working", "source_intent": "card_not_working", "pool": "known"}
+{"id": "m0161", "text": "I have been charged with a fee for paying with my card.", "label": "card_payment_fee_charged", "source_intent": "card_payment_fee_charged", "pool": "known"}
+{"id": "m0162", "text": "Does delivery to the US take long?", "label": "card_delivery_estimate", "source_intent": "card_delivery_estimate", "pool": "known"}
+{"id": "m0163", "text": "Who accepts my card?", "label": "card_acceptance", "source_intent": "card_acceptance", "pool": "known"}
+{"id": "m0164", "text": "The ATM machine stole my card.", "label": "card_swallowed", "source_intent": "card_swallowed", "pool": "known"}
+{"id": "m0165", "text": "I cant find my card, it's gone.", "label": "lost_or_stolen_card", "source_intent": "lost_or_stolen_card", "pool": "known"}
+{"id": "m0166", "text": "Will there be any extra fees for European bank card for top up?", "label": "top_up_by_card_charge", "source_intent": "top_up_by_card_charge", "pool": "known"}
+{"id": "m0167", "text": "What are my remedies if I think I was charged twice for the same expense?", "label": "transaction_charged_twice", "source_intent": "transaction_charged_twice", "pool": "known"}
+{"id": "m0168", "text": "Can I get a card outside the UK?", "label": "country_support", "source_intent": "country_support", "pool": "known"}
+{"id": "m0169", "text": "I have a cryptocurrency exchange that won't go through. Please help me process it.", "label": "beneficiary_not_allowed", "source_intent": "beneficiary_not_allowed", "pool": "known"}
+{"id": "m0170", "text": "When will money be available in my account?", "label": "transfer_timing", "source_intent": "transfer_timing", "pool": "known"}
+{"id": "m0171", "text": "I need to do a refund", "label": "request_refund", "source_intent": "request_refund", "pool": "known"}
+{"id": "m0172", "text": "I don't think my top up is working correctly", "label": "top_up_failed", "source_intent": "top_up_failed", "pool": "known"}
+{"id": "m0173", "text": "My card didn't work in one of the shops.", "label": "declined_card_payment", "source_intent": "declined_card_payment", "pool": "known"}
+{"id": "m0174", "text": "What countries do you do business in?", "label": "country_support", "source_intent": "country_support", "pool": "known"}
+{"id": "m0175", "text": "Does my PIN come with my card?", "label": "get_physical_card", "source_intent": "get_physical_card", "pool": "known"}
+{"id": "m0176", "text": "What other methods are there to verify my identity?", "label": "why_verify_identity", "source_intent": "why_verify_identity", "pool": "known"}
+{"id": "m0177", "text": "Is it possible for me to get money out in a different currency?", "label": "receiving_money", "source_intent": "receiving_money", "pool": "known"}
+{"id": "m0178", "text": "When should I receive my virtual card?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0179", "text": "unhappy with you, how to delete account", "label": "terminate_account", "source_intent": "terminate_account", "pool": "known"}
+{"id": "m0180", "text": "My address has updated and I need to change it.", "label": "edit_personal_details", "source_intent": "edit_personal_details", "pool": "known"}
+{"id": "m0181", "text": "What will happen if I want to add money using an international card? Will I run into any fees?", "label": "top_up_by_card_charge", "source_intent": "top_up_by_card_charge", "pool": "known"}
+{"id": "m0182", "text": "How do I get my top-up verification code?", "label": "verify_top_up", "source_intent": "verify_top_up", "pool": "known"}
+{"id": "m0183", "text": "I need you to cancel a transfer that I made.  It is the wrong account number and the app won't let me stop the transaction.  Please stop it!", "label": "cancel_transfer", "source_intent": "cancel_transfer", "pool": "known"}
+{"id": "m0184", "text": "They charged me wrong for a currency exchange on a purchase.", "label": "card_payment_wrong_exchange_rate", "source_intent": "card_payment_wrong_exchange_rate", "pool": "known"}
+{"id": "m0185", "text": "I need to use my disposable card multiple times a day, is there a cutoff limit?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0186", "text": "The ATM didn't let me get any cash", "label": "declined_cash_withdrawal", "source_intent": "declined_cash_withdrawal", "pool": "known"}
+{"id": "m0187", "text": "I expected a higher exchange rate when I withdrew money. Can you tell me current exchange rates?", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_intent": "wrong_exchange_rate_for_cash_withdrawal", "pool": "known"}
+{"id": "m0188", "text": "There's a recent charge on my card that I know I didn't make because I've never seen the name before. Can we investigate this?", "label": "card_payment_not_recognised", "source_intent": "card_payment_not_recognised", "pool": "known"}
+{"id": "m0189", "text": "Can I do a bank transfer to put additional money in my account because I am out of money?", "label": "transfer_into_account", "source_intent": "transfer_into_account", "pool": "known"}
+{"id": "m0190", "text": "What do you base your exchange rates on?", "label": "exchange_rate", "source_intent": "exchange_rate", "pool": "known"}
+{"id": "m0191", "text": "How much is the fee for a SEPA transfer?", "label": "top_up_by_bank_transfer_charge", "source_intent": "top_up_by_bank_transfer_charge", "pool": "known"}
+{"id": "m0192", "text": "the balance on my account didnt change when i transferred money", "label": "balance_not_updated_after_bank_transfer", "source_intent": "balance_not_updated_after_bank_transfer", "pool": "known"}
+{"id": "m0193", "text": "Can you freeze my card because someone used it while I was out of town. I did not make these purchases.", "label": "compromised_card", "source_intent": "compromised_card", "pool": "known"}
+{"id": "m0194", "text": "Why is my payment pending?", "label": "pending_card_payment", "source_intent": "pending_card_payment", "pool": "known"}
+{"id": "m0195", "text": "What are the steps I follow to transfer money into my account?", "label": "transfer_into_account", "source_intent": "transfer_into_account", "pool": "known"}
+{"id": "m0196", "text": "the conversion value for my card payments is incorrect.", "label": "card_payment_wrong_exchange_rate", "source_intent": "card_payment_wrong_exchange_rate", "pool": "known"}
+{"id": "m0197", "text": "Payments from my disposable virtual card don't work", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0198", "text": "i have not received my card", "label": "card_arrival", "source_intent": "card_arrival", "pool": "known"}
+{"id": "m0199", "text": "Why was I charged a fee for a transfer?", "label": "transfer_fee_charged", "source_intent": "transfer_fee_charged", "pool": "known"}
+{"id": "m0200", "text": "How long with my cash withdrawal stay pending for?", "label": "pending_cash_withdrawal", "source_intent": "pending_cash_withdrawal", "pool": "known"}
+{"id": "m0201", "text": "If I am overseas, how do I change my pin?", "label": "change_pin", "source_intent": "change_pin", "pool": "known"}
+{"id": "m0202", "text": "Why would my topup not go through?", "label": "top_up_failed", "source_intent": "top_up_failed", "pool": "known"}
+{"id": "m0203", "text": "I want to top up using cash, where can I do that?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0204", "text": "Can I exchange money from abroad without additional costs?", "label": "exchange_charge", "source_intent": "exchange_charge", "pool": "known"}
+{"id": "m0205", "text": "Where do I find the virtual card?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0206", "text": "i live in the US can i still get a card?", "label": "country_support", "source_intent": "country_support", "pool": "known"}
+{"id": "m0207", "text": "I have found my lost or stolen card. Is there a way I can link the card with my account through my app again?", "label": "card_linking", "source_intent": "card_linking", "pool": "known"}
+{"id": "m0208", "text": "Can a card stop working?", "label": "card_not_working", "source_intent": "card_not_working", "pool": "known"}
+{"id": "m0209", "text": "I received cash from the ATM earlier, but this shows up as pending in the app.  I've got the cash already.  How can this be still pending?", "label": "pending_cash_withdrawal", "source_intent": "pending_cash_withdrawal", "pool": "known"}
+{"id": "m0210", "text": "The app doesn't believe that I am me", "label": "unable_to_verify_identity", "source_intent": "unable_to_verify_identity", "pool": "known"}
+{"id": "m0211", "text": "Cancel my last transfer", "label": "cancel_transfer", "source_intent": "cancel_transfer", "pool": "known"}
+{"id": "m0212", "text": "I am a new customer, and I happened to look at my app and there is a charge I am not familiar with.  Could you tell me why the extra charge is there?", "label": "extra_charge_on_statement", "source_intent": "extra_charge_on_statement", "pool": "known"}
+{"id": "m0213", "text": "There is a transaction from my account that I don't recognize can you trace back the information so I can make sure it's something I did or not?", "label": "direct_debit_payment_not_recognised", "source_intent": "direct_debit_payment_not_recognised", "pool": "known"}
+{"id": "m0214", "text": "What's the most disposable cards I can have?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0215", "text": "More fees, this time for withdrawing my own cash. Why are you robbing me?", "label": "cash_withdrawal_charge", "source_intent": "cash_withdrawal_charge", "pool": "known"}
+{"id": "m0216", "text": "Cannot access my top up.", "label": "topping_up_by_card", "source_intent": "topping_up_by_card", "pool": "known"}
+{"id": "m0217", "text": "can i get a description of how to use a disposable virtual card", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0218", "text": "im not sure what this charge is for", "label": "card_payment_fee_charged", "source_intent": "card_payment_fee_charged", "pool": "known"}
+{"id": "m0219", "text": "I was taking out funds and was unable to regain my card.", "label": "card_swallowed", "source_intent": "card_swallowed", "pool": "known"}
+{"id": "m0220", "text": "I tryed to make a top-up with cryptocurrency but the payment was referted.", "label": "top_up_reverted", "source_intent": "top_up_reverted", "pool": "known"}
+{"id": "m0221", "text": "Can I make multiple online transactions with my virtual card?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0222", "text": "Can I verify a top up?", "label": "verify_top_up", "source_intent": "verify_top_up", "pool": "known"}
+{"id": "m0223", "text": "I made a payment but the app reverted the payment.", "label": "reverted_card_payment?", "source_intent": "reverted_card_payment?", "pool": "known"}
+{"id": "m0224", "text": "How much does it cost in fees to use your card?", "label": "order_physical_card", "source_intent": "order_physical_card", "pool": "known"}
+{"id": "m0225", "text": "How long does it take to authorise a payment?", "label": "pending_card_payment", "source_intent": "pending_card_payment", "pool": "known"}
+{"id": "m0226", "text": "Why is the cash deposit not showing up in my account?", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_intent": "balance_not_updated_after_cheque_or_cash_deposit", "pool": "known"}
+{"id": "m0227", "text": "Is my cash withdrawal pending?", "label": "pending_cash_withdrawal", "source_intent": "pending_cash_withdrawal", "pool": "known"}
+{"id": "m0228", "text": "I don't recognize a debit payment that was made and would like to find out about the payment.", "label": "direct_debit_payment_not_recognised", "source_intent": "direct_debit_payment_not_recognised", "pool": "known"}
+{"id": "m0229", "text": "What do I do if my card is expiring soon?", "label": "card_about_to_expire", "source_intent": "card_about_to_expire", "pool": "known"}
+{"id": "m0230", "text": "My disposable virtual card is broken.", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0231", "text": "In what ATM can I change my pin?", "label": "change_pin", "source_intent": "change_pin", "pool": "known"}
+{"id": "m0232", "text": "There are some strange charges on my card that I didn't make from a few days ago.  Is my card stolen and if so should I cancel it?  Will I get refunded the charges?", "label": "card_payment_not_recognised", "source_intent": "card_payment_not_recognised", "pool": "known"}
+{"id": "m0233", "text": "I had to pay in order to do a transfer", "label": "transfer_fee_charged", "source_intent": "transfer_fee_charged", "pool": "known"}
+{"id": "m0234", "text": "What all currencies can be exchanged?", "label": "exchange_via_app", "source_intent": "exchange_via_app", "pool": "known"}
+{"id": "m0235", "text": "I made a deposit this morning but it is still pending?", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_intent": "balance_not_updated_after_cheque_or_cash_deposit", "pool": "known"}
+{"id": "m0236", "text": "Can I exchange and hold all fiat currencies?", "label": "fiat_currency_support", "source_intent": "fiat_currency_support", "pool": "known"}
+{"id": "m0237", "text": "Can I verify the source of my funds?", "label": "verify_source_of_funds", "source_intent": "verify_source_of_funds", "pool": "known"}
+{"id": "m0238", "text": "What currencies is an exchange rate calculated in?", "label": "exchange_rate", "source_intent": "exchange_rate", "pool": "known"}
+{"id": "m0239", "text": "Where is the virtual card located?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0240", "text": "The app doesn't show the card I received.", "label": "card_linking", "source_intent": "card_linking", "pool": "known"}
+{"id": "m0241", "text": "What do i need to verify my id?", "label": "unable_to_verify_identity", "source_intent": "unable_to_verify_identity", "pool": "known"}
+{"id": "m0242", "text": "how do VR cards work", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0243", "text": "There's a cash withdraw on my statement that I didn't make.", "label": "cash_withdrawal_not_recognised", "source_intent": "cash_withdrawal_not_recognised", "pool": "known"}
+{"id": "m0244", "text": "Why was my ATM transaction cancelled?", "label": "declined_cash_withdrawal", "source_intent": "declined_cash_withdrawal", "pool": "known"}
+{"id": "m0245", "text": "I don't remember my code to get into the app.", "label": "passcode_forgotten", "source_intent": "passcode_forgotten", "pool": "known"}
+{"id": "m0246", "text": "I would like some help getting a refund back from a seller. It still isn't showing up on my statement and I requested this a long time ago. I'm not sure why it's not returned yet. Can you assist me in getting this money back?", "label": "Refund_not_showing_up", "source_intent": "Refund_not_showing_up", "pool": "known"}
+{"id": "m0247", "text": "How do I exchange my GBP to AUD?", "label": "exchange_via_app", "source_intent": "exchange_via_app", "pool": "known"}
+{"id": "m0248", "text": "There is a problem with my card. Somebody has removed money from my account in a town I haven't been to. Can you please freeze my account immediately?", "label": "cash_withdrawal_not_recognised", "source_intent": "cash_withdrawal_not_recognised", "pool": "known"}
+{"id": "m0249", "text": "Can I use my American Express stored in Apple Pay to top up?", "label": "apple_pay_or_google_pay", "source_intent": "apple_pay_or_google_pay", "pool": "known"}
+{"id": "m0250", "text": "Will salary be received through this?", "label": "receiving_money", "source_intent": "receiving_money", "pool": "known"}
+{"id": "m0251", "text": "There appears to have been a reversion in my top up", "label": "top_up_reverted", "source_intent": "top_up_reverted", "pool": "known"}
+{"id": "m0252", "text": "A cheque deposit hasn't posted to my account, when will my balance update?", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_intent": "balance_not_updated_after_cheque_or_cash_deposit", "pool": "known"}
+{"id": "m0253", "text": "Why doesn't my balance reflect my transfer", "label": "balance_not_updated_after_bank_transfer", "source_intent": "balance_not_updated_after_bank_transfer", "pool": "known"}
+{"id": "m0254", "text": "I feel like too much money was taken during my currency exchange.", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_intent": "wrong_exchange_rate_for_cash_withdrawal", "pool": "known"}
+{"id": "m0255", "text": "Would it be possible to get another card?", "label": "getting_spare_card", "source_intent": "getting_spare_card", "pool": "known"}
+{"id": "m0256", "text": "I'm starting to think my card is lost because it still hasn't arrived, can you help?", "label": "card_arrival", "source_intent": "card_arrival", "pool": "known"}
+{"id": "m0257", "text": "I'm really stuck. I don't know why but my card payment has not gone through.", "label": "declined_card_payment", "source_intent": "declined_card_payment", "pool": "known"}
+{"id": "m0258", "text": "Why isn't my PIN available yet?", "label": "get_physical_card", "source_intent": "get_physical_card", "pool": "known"}
+{"id": "m0259", "text": "Where can I get a disposable virtual card?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0260", "text": "How do I get the Top Up feature on my apple watch working?", "label": "apple_pay_or_google_pay", "source_intent": "apple_pay_or_google_pay", "pool": "known"}
+{"id": "m0261", "text": "I think my child used my card while I wasn't home.", "label": "compromised_card", "source_intent": "compromised_card", "pool": "known"}
+{"id": "m0262", "text": "There is a transaction for $1 and I don't know why it was charged.", "label": "extra_charge_on_statement", "source_intent": "extra_charge_on_statement", "pool": "known"}
+{"id": "m0263", "text": "I am attempting to make a purchase online, but my card is not working.  I know there are funds available, is this an issue on the banks end?", "label": "reverted_card_payment?", "source_intent": "reverted_card_payment?", "pool": "known"}
+{"id": "m0264", "text": "How do I do an international transfer?", "label": "transfer_into_account", "source_intent": "transfer_into_account", "pool": "known"}
+{"id": "m0265", "text": "What do I do if the ATM didn't give me the correct amount I withdrew? I pulled out 30 pounds and the ATM gave me 10 pounds.", "label": "wrong_amount_of_cash_received", "source_intent": "wrong_amount_of_cash_received", "pool": "known"}
+{"id": "m0266", "text": "I transferred my funds, why did it not go through?", "label": "failed_transfer", "source_intent": "failed_transfer", "pool": "known"}
+{"id": "m0267", "text": "When can I expect my card to be delivered to the US?", "label": "card_delivery_estimate", "source_intent": "card_delivery_estimate", "pool": "known"}
+{"id": "m0268", "text": "My daughter would like a card as well, how can we make this happen?", "label": "getting_spare_card", "source_intent": "getting_spare_card", "pool": "known"}
+{"id": "m0269", "text": "Will my transfer immediately show up in my account?", "label": "transfer_timing", "source_intent": "transfer_timing", "pool": "known"}
+{"id": "m0270", "text": "How can I find the nearest ATM?", "label": "atm_support", "source_intent": "atm_support", "pool": "known"}
+{"id": "m0271", "text": "Please help me make a transfer. I keep receiving an error and I'm trying to make the initial mortgage payment for a flat I'm buying. What is the deal here?", "label": "failed_transfer", "source_intent": "failed_transfer", "pool": "known"}
+{"id": "m0272", "text": "I want to return an item.", "label": "request_refund", "source_intent": "request_refund", "pool": "known"}
+{"id": "m0273", "text": "Why did my transfer not go through?", "label": "failed_transfer", "source_intent": "failed_transfer", "pool": "known"}
+{"id": "m0274", "text": "I want to close my account", "label": "terminate_account", "source_intent": "terminate_account", "pool": "known"}
+{"id": "m0275", "text": "Is there a way to transfer funds directly from my card?", "label": "topping_up_by_card", "source_intent": "topping_up_by_card", "pool": "known"}
+{"id": "m0276", "text": "How do I get my salary through this account?", "label": "receiving_money", "source_intent": "receiving_money", "pool": "known"}
+{"id": "m0277", "text": "My top up is pending.", "label": "pending_top_up", "source_intent": "pending_top_up", "pool": "known"}
+{"id": "m0278", "text": "How long until my friend receives my transaction?", "label": "transfer_not_received_by_recipient", "source_intent": "transfer_not_received_by_recipient", "pool": "known"}
+{"id": "m0279", "text": "How can I freeze a stolen card?", "label": "lost_or_stolen_card", "source_intent": "lost_or_stolen_card", "pool": "known"}
+{"id": "m0280", "text": "Why is there a fee for an extra pound in my statement?", "label": "extra_charge_on_statement", "source_intent": "extra_charge_on_statement", "pool": "known"}
+{"id": "m0281", "text": "I was charged more when I transferred!", "label": "transfer_fee_charged", "source_intent": "transfer_fee_charged", "pool": "known"}
+{"id": "m0282", "text": "How old does my kids need to be to open an account?", "label": "age_limit", "source_intent": "age_limit", "pool": "known"}
+{"id": "m0283", "text": "Which credit or debit cards can I use to top up?", "label": "supported_cards_and_currencies", "source_intent": "supported_cards_and_currencies", "pool": "known"}
+{"id": "m0284", "text": "I didn't make this direct debit transaction", "label": "direct_debit_payment_not_recognised", "source_intent": "direct_debit_payment_not_recognised", "pool": "known"}
+{"id": "m0285", "text": "I got double charged for a payment so how do I fix that?", "label": "transaction_charged_twice", "source_intent": "transaction_charged_twice", "pool": "known"}
+{"id": "m0286", "text": "How many disposable virtual cards can I have?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0287", "text": "How can I unlock my pin from too many tries?", "label": "pin_blocked", "source_intent": "pin_blocked", "pool": "known"}
+{"id": "m0288", "text": "Something went wrong with my withdrawal. The amount of money isn't right.", "label": "wrong_amount_of_cash_received", "source_intent": "wrong_amount_of_cash_received", "pool": "known"}
+{"id": "m0289", "text": "I received my American Express card, but I am having problems making it work with Apple pay.  Can you help me with this problem?", "label": "apple_pay_or_google_pay", "source_intent": "apple_pay_or_google_pay", "pool": "known"}
+{"id": "m0290", "text": "Is there a location near me that i can change my PIN?", "label": "change_pin", "source_intent": "change_pin", "pool": "known"}
+{"id": "m0291", "text": "Can I check somewhere if there will be a fee on my payment or not? Seems you are charging in some cases, what's the pattern there?", "label": "card_payment_fee_charged", "source_intent": "card_payment_fee_charged", "pool": "known"}
+{"id": "m0292", "text": "Can someone assist me by explaining why my card is not working?", "label": "card_not_working", "source_intent": "card_not_working", "pool": "known"}
+{"id": "m0293", "text": "why do i not have a virtual card", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0294", "text": "My card payment did not complete.", "label": "declined_card_payment", "source_intent": "declined_card_payment", "pool": "known"}
+{"id": "m0295", "text": "I would like to know any restrictions for the disposable cards.", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0296", "text": "How do I convert currencies with the app?", "label": "exchange_via_app", "source_intent": "exchange_via_app", "pool": "known"}
+{"id": "m0297", "text": "Can you tell my why my card payment has been reverted.", "label": "reverted_card_payment?", "source_intent": "reverted_card_payment?", "pool": "known"}
+{"id": "m0298", "text": "I got my new card but I am not sure if it need s activated and how?", "label": "activate_my_card", "source_intent": "activate_my_card", "pool": "known"}
+{"id": "m0299", "text": "How do the disposable cards work?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0300", "text": "How come my disposable virtual card used to pay for a gym subscription got rejected?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0301", "text": "How can I verify my indentity?", "label": "verify_my_identity", "source_intent": "verify_my_identity", "pool": "known"}
+{"id": "m0302", "text": "I still have not received my new card, I ordered over a week ago.", "label": "card_arrival", "source_intent": "card_arrival", "pool": "known"}
+{"id": "m0303", "text": "What is the tracking number for my card that was mailed?", "label": "card_arrival", "source_intent": "card_arrival", "pool": "known"}
+{"id": "m0304", "text": "Is it possible to also get a disposable virtual card?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0305", "text": "What type of deposits do you accept into my account?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0306", "text": "The app reverted my action when I topped up.", "label": "top_up_reverted", "source_intent": "top_up_reverted", "pool": "known"}
+{"id": "m0307", "text": "I requested a refund from a merchant days ago but I do not see it in my account.", "label": "Refund_not_showing_up", "source_intent": "Refund_not_showing_up", "pool": "known"}
+{"id": "m0308", "text": "If I transfer money from my bank to top-up my account will I be charged?", "label": "top_up_by_bank_transfer_charge", "source_intent": "top_up_by_bank_transfer_charge", "pool": "known"}
+{"id": "m0309", "text": "Something is wrong with my passcode", "label": "passcode_forgotten", "source_intent": "passcode_forgotten", "pool": "known"}
+{"id": "m0310", "text": "I would appreciate it if I could get an item refunded", "label": "request_refund", "source_intent": "request_refund", "pool": "known"}
+{"id": "m0311", "text": "Hi, i don't know what's going on i've just paid for my top up twice by accident can you help me get a refund please.", "label": "top_up_reverted", "source_intent": "top_up_reverted", "pool": "known"}
+{"id": "m0312", "text": "Why hasn't my balance increased after depositing a check?", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_intent": "balance_not_updated_after_cheque_or_cash_deposit", "pool": "known"}
+{"id": "m0313", "text": "I see some fees for cash withdraw.", "label": "cash_withdrawal_charge", "source_intent": "cash_withdrawal_charge", "pool": "known"}
+{"id": "m0314", "text": "How do I go through the process of currency exchange?", "label": "exchange_via_app", "source_intent": "exchange_via_app", "pool": "known"}
+{"id": "m0315", "text": "I could not do a transfer because it was declined", "label": "declined_transfer", "source_intent": "declined_transfer", "pool": "known"}
+{"id": "m0316", "text": "Someone has taken my money and I don't know who", "label": "direct_debit_payment_not_recognised", "source_intent": "direct_debit_payment_not_recognised", "pool": "known"}
+{"id": "m0317", "text": "I need a new passcode.", "label": "passcode_forgotten", "source_intent": "passcode_forgotten", "pool": "known"}
+{"id": "m0318", "text": "Fix my contactless", "label": "contactless_not_working", "source_intent": "contactless_not_working", "pool": "known"}
+{"id": "m0319", "text": "How do people send me money?", "label": "receiving_money", "source_intent": "receiving_money", "pool": "known"}
+{"id": "m0320", "text": "Why didn't my transfer go through?", "label": "failed_transfer", "source_intent": "failed_transfer", "pool": "known"}
+{"id": "m0321", "text": "Will filling stations accept my card?", "label": "card_acceptance", "source_intent": "card_acceptance", "pool": "known"}
+{"id": "m0322", "text": "Can I add to my account balance with a cheque?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0323", "text": "How many times can I use a disposable card?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0324", "text": "What is the amount of disposable cards I can have each day?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0325", "text": "I am traveling to Germany, Will I be able to use my card there?", "label": "card_acceptance", "source_intent": "card_acceptance", "pool": "known"}
+{"id": "m0326", "text": "How can I cancel a transfer?", "label": "cancel_transfer", "source_intent": "cancel_transfer", "pool": "known"}
+{"id": "m0327", "text": "How do I make my virtual card work?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0328", "text": "I asked for $100 cash but only got $20?", "label": "wrong_amount_of_cash_received", "source_intent": "wrong_amount_of_cash_received", "pool": "known"}
+{"id": "m0329", "text": "Why hasn't my top-up been completed?", "label": "pending_top_up", "source_intent": "pending_top_up", "pool": "known"}
+{"id": "m0330", "text": "My withdrawl is still pending.  Why?", "label": "pending_cash_withdrawal", "source_intent": "pending_cash_withdrawal", "pool": "known"}
+{"id": "m0331", "text": "Where can I find the top-up verification code?", "label": "verify_top_up", "source_intent": "verify_top_up", "pool": "known"}
+{"id": "m0332", "text": "My transaction was just declined when I was using my disposable virtual card. What can I do?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0333", "text": "Some idiot stole my card.", "label": "lost_or_stolen_card", "source_intent": "lost_or_stolen_card", "pool": "known"}
+{"id": "m0334", "text": "Can I get a card despite the fact I'm not in the UK?", "label": "country_support", "source_intent": "country_support", "pool": "known"}
+{"id": "m0335", "text": "How can I stop fraud on my account right now?", "label": "compromised_card", "source_intent": "compromised_card", "pool": "known"}
+{"id": "m0336", "text": "When I got cash, my exchange rate was wrong.", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_intent": "wrong_exchange_rate_for_cash_withdrawal", "pool": "known"}
+{"id": "m0337", "text": "Why is your exchange rate for my card payment wrong", "label": "card_payment_wrong_exchange_rate", "source_intent": "card_payment_wrong_exchange_rate", "pool": "known"}
+{"id": "m0338", "text": "Are there limits on auto top-up?", "label": "automatic_top_up", "source_intent": "automatic_top_up", "pool": "known"}
+{"id": "m0339", "text": "how long do money transfers take?", "label": "transfer_not_received_by_recipient", "source_intent": "transfer_not_received_by_recipient", "pool": "known"}
+{"id": "m0340", "text": "Change currency", "label": "exchange_via_app", "source_intent": "exchange_via_app", "pool": "known"}
+{"id": "m0341", "text": "I see that I have been charged multiple times for the same transaction.", "label": "transaction_charged_twice", "source_intent": "transaction_charged_twice", "pool": "known"}
+{"id": "m0342", "text": "Can I transfer money to a beneficiery?", "label": "beneficiary_not_allowed", "source_intent": "beneficiary_not_allowed", "pool": "known"}
+{"id": "m0343", "text": "Will a transfer incur a fee?", "label": "top_up_by_bank_transfer_charge", "source_intent": "top_up_by_bank_transfer_charge", "pool": "known"}
+{"id": "m0344", "text": "Can it be delivered by a specific date?", "label": "card_delivery_estimate", "source_intent": "card_delivery_estimate", "pool": "known"}
+{"id": "m0345", "text": "Is it a good time to exchange?", "label": "exchange_rate", "source_intent": "exchange_rate", "pool": "known"}
+{"id": "m0346", "text": "When will my funds transfer?", "label": "transfer_not_received_by_recipient", "source_intent": "transfer_not_received_by_recipient", "pool": "known"}
+{"id": "m0347", "text": "My transfer didn't go through.", "label": "failed_transfer", "source_intent": "failed_transfer", "pool": "known"}
+{"id": "m0348", "text": "How much am I charged to receive money?", "label": "top_up_by_bank_transfer_charge", "source_intent": "top_up_by_bank_transfer_charge", "pool": "known"}
+{"id": "m0349", "text": "Can i make transactions before identity verification is complete?", "label": "why_verify_identity", "source_intent": "why_verify_identity", "pool": "known"}
+{"id": "m0350", "text": "Where do I order my card?", "label": "order_physical_card", "source_intent": "order_physical_card", "pool": "known"}
+{"id": "m0351", "text": "I checked the app and saw an extra cash withdrawal that I didn't authorize", "label": "cash_withdrawal_not_recognised", "source_intent": "cash_withdrawal_not_recognised", "pool": "known"}
+{"id": "m0352", "text": "for some reason I am having a problem with verifying my identity.", "label": "unable_to_verify_identity", "source_intent": "unable_to_verify_identity", "pool": "known"}
+{"id": "m0353", "text": "How do I do a successful transfer to an account?", "label": "beneficiary_not_allowed", "source_intent": "beneficiary_not_allowed", "pool": "known"}
+{"id": "m0354", "text": "My card is still pending, I've been waiting a while.", "label": "pending_card_payment", "source_intent": "pending_card_payment", "pool": "known"}
+{"id": "m0355", "text": "My virtual card won't work.", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0356", "text": "There is a withdrawal that isn't mind in the app.", "label": "cash_withdrawal_not_recognised", "source_intent": "cash_withdrawal_not_recognised", "pool": "known"}
+{"id": "m0357", "text": "My card is about to expire.", "label": "card_about_to_expire", "source_intent": "card_about_to_expire", "pool": "known"}
+{"id": "m0358", "text": "I forgot my password", "label": "passcode_forgotten", "source_intent": "passcode_forgotten", "pool": "known"}
+{"id": "m0359", "text": "How do I use my new card?", "label": "activate_my_card", "source_intent": "activate_my_card", "pool": "known"}
+{"id": "m0360", "text": "Do I need any kind of documentation for the identity check?", "label": "verify_my_identity", "source_intent": "verify_my_identity", "pool": "known"}
+{"id": "m0361", "text": "Pending transfer?", "label": "pending_transfer", "source_intent": "pending_transfer", "pool": "known"}
+{"id": "m0362", "text": "Why do I have to verify the top-up that I started?", "label": "verify_top_up", "source_intent": "verify_top_up", "pool": "known"}
+{"id": "m0363", "text": "Can you tell me why my refund is not showing in my statement?", "label": "Refund_not_showing_up", "source_intent": "Refund_not_showing_up", "pool": "known"}
+{"id": "m0364", "text": "What methods can I use to add money to my account?", "label": "transfer_into_account", "source_intent": "transfer_into_account", "pool": "known"}
+{"id": "m0365", "text": "What information do you need to verify my Source of Funds?", "label": "verify_source_of_funds", "source_intent": "verify_source_of_funds", "pool": "known"}
+{"id": "m0366", "text": "Can you tell me how to close my account?", "label": "terminate_account", "source_intent": "terminate_account", "pool": "known"}
+{"id": "m0367", "text": "Is cash good to top up with?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0368", "text": "Where are the virtual cards located?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0369", "text": "Can I top up using my car?", "label": "topping_up_by_card", "source_intent": "topping_up_by_card", "pool": "known"}
+{"id": "m0370", "text": "What countries do you currently do business in?", "label": "country_support", "source_intent": "country_support", "pool": "known"}
+{"id": "m0371", "text": "I would like a temporary virtual card", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0372", "text": "I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's broken?", "label": "declined_transfer", "source_intent": "declined_transfer", "pool": "known"}
+{"id": "m0373", "text": "locations to withdraw money", "label": "atm_support", "source_intent": "atm_support", "pool": "known"}
+{"id": "m0374", "text": "Tell me how to reset the passcode.", "label": "passcode_forgotten", "source_intent": "passcode_forgotten", "pool": "known"}
+{"id": "m0375", "text": "Why is my cash withdrawal from the ATM still not yet showing as confirmed in my account?", "label": "pending_cash_withdrawal", "source_intent": "pending_cash_withdrawal", "pool": "known"}
+{"id": "m0376", "text": "I need to get some more physical cards.", "label": "getting_spare_card", "source_intent": "getting_spare_card", "pool": "known"}
+{"id": "m0377", "text": "Oh no!  I lost my card!  Help!", "label": "lost_or_stolen_card", "source_intent": "lost_or_stolen_card", "pool": "known"}
+{"id": "m0378", "text": "I need to use a European card for a top up, what will the charge be?", "label": "top_up_by_card_charge", "source_intent": "top_up_by_card_charge", "pool": "known"}
+{"id": "m0379", "text": "Can you tell me where I can order a virtual card?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0380", "text": "How do I link a card that I already have?", "label": "card_linking", "source_intent": "card_linking", "pool": "known"}
+{"id": "m0381", "text": "Is there a charge for a foreign currency exchange?", "label": "exchange_charge", "source_intent": "exchange_charge", "pool": "known"}
+{"id": "m0382", "text": "How many disposable cards can I have?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0383", "text": "How long does it take for a refund?", "label": "Refund_not_showing_up", "source_intent": "Refund_not_showing_up", "pool": "known"}
+{"id": "m0384", "text": "what is source of my funds, need to verify", "label": "verify_source_of_funds", "source_intent": "verify_source_of_funds", "pool": "known"}
+{"id": "m0385", "text": "I need to top up cash, How do I do it?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0386", "text": "I have to have several disposable cards per day.", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0387", "text": "While I was checking out in the grocery store, I realized I needed cash so I requested some.  However, I noticed there was a fee for this transaction.  Why did I get charged a fee?", "label": "cash_withdrawal_charge", "source_intent": "cash_withdrawal_charge", "pool": "known"}
+{"id": "m0388", "text": "Do ATM cash withdrawals carry a charge now? They've been free in the past, but all of a sudden I have to pay to make ATM withdrawals?", "label": "cash_withdrawal_charge", "source_intent": "cash_withdrawal_charge", "pool": "known"}
+{"id": "m0389", "text": "I would like to cancel a payment. I purchased something several days ago and i still have not received it.", "label": "request_refund", "source_intent": "request_refund", "pool": "known"}
+{"id": "m0390", "text": "Where do I locate topping up with cash.", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0391", "text": "My cash withdrawl was declined why?", "label": "declined_cash_withdrawal", "source_intent": "declined_cash_withdrawal", "pool": "known"}
+{"id": "m0392", "text": "My phone was stolen so I no longer have access to the app.", "label": "lost_or_stolen_phone", "source_intent": "lost_or_stolen_phone", "pool": "known"}
+{"id": "m0393", "text": "I made a transfer a few hours ago from a UK banking account.  I do not yet see the transfer.  Please check on this for me.", "label": "balance_not_updated_after_bank_transfer", "source_intent": "balance_not_updated_after_bank_transfer", "pool": "known"}
+{"id": "m0394", "text": "When will my card payment be done pending?", "label": "pending_card_payment", "source_intent": "pending_card_payment", "pool": "known"}
+{"id": "m0395", "text": "Please help me get a virtual card.", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0396", "text": "What do I do with my card PIN?", "label": "get_physical_card", "source_intent": "get_physical_card", "pool": "known"}
+{"id": "m0397", "text": "Can I use the system Google Pay for top-ups?", "label": "apple_pay_or_google_pay", "source_intent": "apple_pay_or_google_pay", "pool": "known"}
+{"id": "m0398", "text": "Am I able to get a second card?", "label": "getting_spare_card", "source_intent": "getting_spare_card", "pool": "known"}
+{"id": "m0399", "text": "I think someone has access to my card numbers that shouldn't.", "label": "compromised_card", "source_intent": "compromised_card", "pool": "known"}
+{"id": "m0400", "text": "Is there a discount for frequently exchanging currencies?", "label": "exchange_charge", "source_intent": "exchange_charge", "pool": "known"}
+{"id": "m0401", "text": "I am having difficulties to verify my identity.", "label": "unable_to_verify_identity", "source_intent": "unable_to_verify_identity", "pool": "known"}
+{"id": "m0402", "text": "Can i get a single use virtual card", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0403", "text": "May I choose between Visa and Mastercard?", "label": "visa_or_mastercard", "source_intent": "visa_or_mastercard", "pool": "known"}
+{"id": "m0404", "text": "The amount of cash I received was incorrect", "label": "wrong_amount_of_cash_received", "source_intent": "wrong_amount_of_cash_received", "pool": "known"}
+{"id": "m0405", "text": "My ATM transaction was unsuccessful.", "label": "declined_cash_withdrawal", "source_intent": "declined_cash_withdrawal", "pool": "known"}
+{"id": "m0406", "text": "Will there be any charges for money received?", "label": "top_up_by_bank_transfer_charge", "source_intent": "top_up_by_bank_transfer_charge", "pool": "known"}
+{"id": "m0407", "text": "What are the fees to get a physical card?", "label": "order_physical_card", "source_intent": "order_physical_card", "pool": "known"}
+{"id": "m0408", "text": "Can I get paid in another currency?", "label": "receiving_money", "source_intent": "receiving_money", "pool": "known"}
+{"id": "m0409", "text": "What fiat currencies are used for holding transactions?", "label": "fiat_currency_support", "source_intent": "fiat_currency_support", "pool": "known"}
+{"id": "m0410", "text": "I would like to delete my account please.", "label": "terminate_account", "source_intent": "terminate_account", "pool": "known"}
+{"id": "m0411", "text": "What's the process for ID verification?", "label": "verify_my_identity", "source_intent": "verify_my_identity", "pool": "known"}
+{"id": "m0412", "text": "I am unhappy with my purchase, how do I cancel the order?", "label": "request_refund", "source_intent": "request_refund", "pool": "known"}
+{"id": "m0413", "text": "Can I make sure my card is delivered on a specific day?", "label": "card_delivery_estimate", "source_intent": "card_delivery_estimate", "pool": "known"}
+{"id": "m0414", "text": "Is Apple Pay a possible top up option?", "label": "apple_pay_or_google_pay", "source_intent": "apple_pay_or_google_pay", "pool": "known"}
+{"id": "m0415", "text": "I can't get money out of the ATM", "label": "declined_cash_withdrawal", "source_intent": "declined_cash_withdrawal", "pool": "known"}
+{"id": "m0416", "text": "Where has my available money come from?", "label": "verify_source_of_funds", "source_intent": "verify_source_of_funds", "pool": "known"}
+{"id": "m0417", "text": "Is it okay to use a bank card to top up", "label": "top_up_by_card_charge", "source_intent": "top_up_by_card_charge", "pool": "known"}
+{"id": "m0418", "text": "Can I be topped up once I hit a certain balance?", "label": "automatic_top_up", "source_intent": "automatic_top_up", "pool": "known"}
+{"id": "m0419", "text": "i was charged when i used a us issued card. why and what cards are free to use to add money", "label": "top_up_by_card_charge", "source_intent": "top_up_by_card_charge", "pool": "known"}
+{"id": "m0420", "text": "How many disposable cards per day am I allowed to have?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0421", "text": "Is it permissible to hold money in multiple currencies?", "label": "fiat_currency_support", "source_intent": "fiat_currency_support", "pool": "known"}
+{"id": "m0422", "text": "My top up was denied in the app.", "label": "top_up_failed", "source_intent": "top_up_failed", "pool": "known"}
+{"id": "m0423", "text": "There is a charge on my card that I did not make", "label": "card_payment_not_recognised", "source_intent": "card_payment_not_recognised", "pool": "known"}
+{"id": "m0424", "text": "My cash deposit from a week ago hasn't shown up. I need the money - how quickly can you sort this out?", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_intent": "balance_not_updated_after_cheque_or_cash_deposit", "pool": "known"}
+{"id": "m0425", "text": "Why can't I top up with a cheque?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0426", "text": "Why do you keep declining my transfers?it was always been working really well so far but when I tried to buy something just now the card got declined . I tried couple of times already  but same thing is happening.", "label": "declined_transfer", "source_intent": "declined_transfer", "pool": "known"}
+{"id": "m0427", "text": "I have to verify the source of my funds", "label": "verify_source_of_funds", "source_intent": "verify_source_of_funds", "pool": "known"}
+{"id": "m0428", "text": "I did not get as much cash as I requested at the ATM.", "label": "wrong_amount_of_cash_received", "source_intent": "wrong_amount_of_cash_received", "pool": "known"}
+{"id": "m0429", "text": "I lost my phone and need help securing it.", "label": "lost_or_stolen_phone", "source_intent": "lost_or_stolen_phone", "pool": "known"}
+{"id": "m0430", "text": "I am waiting for a pending money transfer to process.", "label": "pending_transfer", "source_intent": "pending_transfer", "pool": "known"}
+{"id": "m0431", "text": "What ATMs is the card okay to use at?", "label": "atm_support", "source_intent": "atm_support", "pool": "known"}
+{"id": "m0432", "text": "My card was not accepted.", "label": "declined_card_payment", "source_intent": "declined_card_payment", "pool": "known"}
+{"id": "m0433", "text": "Why can't I use my virtual card for subscription services?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0434", "text": "Why was my virtual card declined when attempting to setup automatic billing?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0435", "text": "Why was my card payment reverted?", "label": "reverted_card_payment?", "source_intent": "reverted_card_payment?", "pool": "known"}
+{"id": "m0436", "text": "what is the disposable cards limit?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0437", "text": "I'm unable to use contactless payments for purchases.", "label": "contactless_not_working", "source_intent": "contactless_not_working", "pool": "known"}
+{"id": "m0438", "text": "There is a odd withdrawal on my account.", "label": "cash_withdrawal_not_recognised", "source_intent": "cash_withdrawal_not_recognised", "pool": "known"}
+{"id": "m0439", "text": "Why was my payment cancelled?", "label": "reverted_card_payment?", "source_intent": "reverted_card_payment?", "pool": "known"}
+{"id": "m0440", "text": "I was unable to make a transfer to another account.", "label": "beneficiary_not_allowed", "source_intent": "beneficiary_not_allowed", "pool": "known"}
+{"id": "m0441", "text": "Hi. I just withdrew cash from an ATM and received the wrong amount. However, my app shows the correct amount I withdrew. How do I get the rest of the cash?", "label": "wrong_amount_of_cash_received", "source_intent": "wrong_amount_of_cash_received", "pool": "known"}
+{"id": "m0442", "text": "I am seeing pending from the card payment I made.", "label": "pending_card_payment", "source_intent": "pending_card_payment", "pool": "known"}
+{"id": "m0443", "text": "An ATM fee was attached to my recent withdrawal.", "label": "cash_withdrawal_charge", "source_intent": "cash_withdrawal_charge", "pool": "known"}
+{"id": "m0444", "text": "how long and how much does it cost for new card", "label": "card_about_to_expire", "source_intent": "card_about_to_expire", "pool": "known"}
+{"id": "m0445", "text": "How do I get my paycheck through this?", "label": "receiving_money", "source_intent": "receiving_money", "pool": "known"}
+{"id": "m0446", "text": "Why was the exchange rate different when I withdrew my cash?", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_intent": "wrong_exchange_rate_for_cash_withdrawal", "pool": "known"}
+{"id": "m0447", "text": "How do I add the card to my account?", "label": "card_linking", "source_intent": "card_linking", "pool": "known"}
+{"id": "m0448", "text": "What is the youngest someone can be to open an account?", "label": "age_limit", "source_intent": "age_limit", "pool": "known"}
+{"id": "m0449", "text": "Does it cost extra to exchange currencies?", "label": "exchange_charge", "source_intent": "exchange_charge", "pool": "known"}
+{"id": "m0450", "text": "Why was I charged an extra fee when using a card?", "label": "card_payment_fee_charged", "source_intent": "card_payment_fee_charged", "pool": "known"}
+{"id": "m0451", "text": "I'm still waiting on my card to be delivered.", "label": "card_arrival", "source_intent": "card_arrival", "pool": "known"}
+{"id": "m0452", "text": "The card got declined twice when I tried to use it to buy something online yesterday.", "label": "declined_transfer", "source_intent": "declined_transfer", "pool": "known"}
+{"id": "m0453", "text": "What are some reasons that would cause ATM machines to decline my card? It has happened to me multiple times!", "label": "declined_cash_withdrawal", "source_intent": "declined_cash_withdrawal", "pool": "known"}
+{"id": "m0454", "text": "help me find the top-up card's verification code?", "label": "verify_top_up", "source_intent": "verify_top_up", "pool": "known"}
+{"id": "m0455", "text": "I want to add money but don't know what currencies you accept, can you tell me?", "label": "supported_cards_and_currencies", "source_intent": "supported_cards_and_currencies", "pool": "known"}
+{"id": "m0456", "text": "Why was my Payment declined", "label": "declined_card_payment", "source_intent": "declined_card_payment", "pool": "known"}
+{"id": "m0457", "text": "Can I still use my account, even though the identity verification has not passed yet?", "label": "why_verify_identity", "source_intent": "why_verify_identity", "pool": "known"}
+{"id": "m0458", "text": "How do I get a physical card?", "label": "order_physical_card", "source_intent": "order_physical_card", "pool": "known"}
+{"id": "m0459", "text": "Send my card as soon as you are able to.", "label": "card_delivery_estimate", "source_intent": "card_delivery_estimate", "pool": "known"}
+{"id": "m0460", "text": "I am having trouble proving my identity.", "label": "unable_to_verify_identity", "source_intent": "unable_to_verify_identity", "pool": "known"}
+{"id": "m0461", "text": "Are the top-ups limited?", "label": "top_up_limits", "source_intent": "top_up_limits", "pool": "known"}
+{"id": "m0462", "text": "Hey, my card was declined at an ATM in the city centre theatre. My account says the transaction is pending, though. I didn't get the money, though, so what does that mean?", "label": "pending_cash_withdrawal", "source_intent": "pending_cash_withdrawal", "pool": "known"}
+{"id": "m0463", "text": "Why doesn't the app believe I am who I say I am?", "label": "unable_to_verify_identity", "source_intent": "unable_to_verify_identity", "pool": "known"}
+{"id": "m0464", "text": "Why has my transfer failed?", "label": "failed_transfer", "source_intent": "failed_transfer", "pool": "known"}
+{"id": "m0465", "text": "I have waited 15 days, but my payment still hasn't cleared.", "label": "pending_card_payment", "source_intent": "pending_card_payment", "pool": "known"}
+{"id": "m0466", "text": "My disposable virtual card doesn't seem to work", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0467", "text": "How long does it take for transfers to finish?  I sent funds to my pal, and she says that she has not gotten anything.", "label": "transfer_not_received_by_recipient", "source_intent": "transfer_not_received_by_recipient", "pool": "known"}
+{"id": "m0468", "text": "What if I need my salary in a different currency?", "label": "receiving_money", "source_intent": "receiving_money", "pool": "known"}
+{"id": "m0469", "text": "Weird charges are appearing in my debit account.", "label": "direct_debit_payment_not_recognised", "source_intent": "direct_debit_payment_not_recognised", "pool": "known"}
+{"id": "m0470", "text": "It didnt work when I tried to pay contactless at the bus today. Why?", "label": "contactless_not_working", "source_intent": "contactless_not_working", "pool": "known"}
+{"id": "m0471", "text": "Trouble transferring transaction contact for help", "label": "declined_transfer", "source_intent": "declined_transfer", "pool": "known"}
+{"id": "m0472", "text": "My card is stuck in the ATM, what can I do?", "label": "card_swallowed", "source_intent": "card_swallowed", "pool": "known"}
+{"id": "m0473", "text": "I transferred money and was charged and want to know why.", "label": "transfer_fee_charged", "source_intent": "transfer_fee_charged", "pool": "known"}
+{"id": "m0474", "text": "What would lead to my top up still pending?", "label": "pending_top_up", "source_intent": "pending_top_up", "pool": "known"}
+{"id": "m0475", "text": "im not paying this transfer fee", "label": "transfer_fee_charged", "source_intent": "transfer_fee_charged", "pool": "known"}
+{"id": "m0476", "text": "What are disposable cards?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0477", "text": "I went to withdraw some cash earlier today, but seems the ATM gave me the wrong amount of cash! The amount showing up in the app is a lot more", "label": "wrong_amount_of_cash_received", "source_intent": "wrong_amount_of_cash_received", "pool": "known"}
+{"id": "m0478", "text": "How do I deposit my paycheck to this account?", "label": "receiving_money", "source_intent": "receiving_money", "pool": "known"}
+{"id": "m0479", "text": "Send me a physical card", "label": "order_physical_card", "source_intent": "order_physical_card", "pool": "known"}
+{"id": "m0480", "text": "I am not being recognized by the app.", "label": "unable_to_verify_identity", "source_intent": "unable_to_verify_identity", "pool": "known"}
+{"id": "m0481", "text": "Is there a maximum amount of top-ups?", "label": "top_up_limits", "source_intent": "top_up_limits", "pool": "known"}
+{"id": "m0482", "text": "Are you able to unblock my pin?", "label": "pin_blocked", "source_intent": "pin_blocked", "pool": "known"}
+{"id": "m0483", "text": "I need support options, I want to top my card", "label": "supported_cards_and_currencies", "source_intent": "supported_cards_and_currencies", "pool": "known"}
+{"id": "m0484", "text": "help me with my transfer", "label": "failed_transfer", "source_intent": "failed_transfer", "pool": "known"}
+{"id": "m0485", "text": "What do I need to do to change the address on my account?", "label": "edit_personal_details", "source_intent": "edit_personal_details", "pool": "known"}
+{"id": "m0486", "text": "The rate applied to my foreign purchase was incorrect", "label": "card_payment_wrong_exchange_rate", "source_intent": "card_payment_wrong_exchange_rate", "pool": "known"}
+{"id": "m0487", "text": "I need to verify my identity, but how do I do that?", "label": "verify_my_identity", "source_intent": "verify_my_identity", "pool": "known"}
+{"id": "m0488", "text": "I didn't get cash from an ATM, but the app says I did", "label": "cash_withdrawal_not_recognised", "source_intent": "cash_withdrawal_not_recognised", "pool": "known"}
+{"id": "m0489", "text": "what is the virtual card", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0490", "text": "How can I find out where my contactless works?", "label": "contactless_not_working", "source_intent": "contactless_not_working", "pool": "known"}
+{"id": "m0491", "text": "How long does a transfer take from china?", "label": "transfer_timing", "source_intent": "transfer_timing", "pool": "known"}
+{"id": "m0492", "text": "i want to track the card you sent", "label": "card_arrival", "source_intent": "card_arrival", "pool": "known"}
+{"id": "m0493", "text": "I'm tired of all the problems I've had. I want to quit this account!", "label": "terminate_account", "source_intent": "terminate_account", "pool": "known"}
+{"id": "m0494", "text": "If I feel someone has my card information, can I get a new card?", "label": "compromised_card", "source_intent": "compromised_card", "pool": "known"}
+{"id": "m0495", "text": "I think something may have happened that caused a charge to show up twice.", "label": "transaction_charged_twice", "source_intent": "transaction_charged_twice", "pool": "known"}
+{"id": "m0496", "text": "Can I submit a check or cash payment?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0497", "text": "going to need a new card what are the fees and time it takes", "label": "card_about_to_expire", "source_intent": "card_about_to_expire", "pool": "known"}
+{"id": "m0498", "text": "How do I know if my top up was unsuccessful?", "label": "top_up_failed", "source_intent": "top_up_failed", "pool": "known"}
+{"id": "m0499", "text": "Why do I get charged additional fees on some payments, but not others?", "label": "card_payment_fee_charged", "source_intent": "card_payment_fee_charged", "pool": "known"}
+{"id": "m0500", "text": "Where can I go to get a virtual card?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0501", "text": "The balance on my account wasn't updated after I made a depost.", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_intent": "balance_not_updated_after_cheque_or_cash_deposit", "pool": "known"}
+{"id": "m0502", "text": "My phone was stolen yesterday.  What should I do?", "label": "lost_or_stolen_phone", "source_intent": "lost_or_stolen_phone", "pool": "known"}
+{"id": "m0503", "text": "Can i cancel a charge?", "label": "cancel_transfer", "source_intent": "cancel_transfer", "pool": "known"}
+{"id": "m0504", "text": "I wanted to use my contactless at the metro today but it didn't accept it!", "label": "contactless_not_working", "source_intent": "contactless_not_working", "pool": "known"}
+{"id": "m0505", "text": "Hello! I need to order a disposable virtual card. Where can I do that at?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0506", "text": "Where do I find the top-up verification code?", "label": "verify_top_up", "source_intent": "verify_top_up", "pool": "known"}
+{"id": "m0507", "text": "Do you know what the restriction of the disposable cards are?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0508", "text": "Why would my transfer be declined? I've checked that I've put in all the right details, but it is still declined.", "label": "declined_transfer", "source_intent": "declined_transfer", "pool": "known"}
+{"id": "m0509", "text": "Do you offer Visa or Mastercard?", "label": "visa_or_mastercard", "source_intent": "visa_or_mastercard", "pool": "known"}
+{"id": "m0510", "text": "Can I use this card at an ATM?", "label": "atm_support", "source_intent": "atm_support", "pool": "known"}
+{"id": "m0511", "text": "What is the necessity of verifying the top up?", "label": "verify_top_up", "source_intent": "verify_top_up", "pool": "known"}
+{"id": "m0512", "text": "When can I order a disposable virtual card?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0513", "text": "What options do I have for holding currencies?", "label": "fiat_currency_support", "source_intent": "fiat_currency_support", "pool": "known"}
+{"id": "m0514", "text": "Since my pin is blocked, would you help me unblock it?", "label": "pin_blocked", "source_intent": "pin_blocked", "pool": "known"}
+{"id": "m0515", "text": "Where can I find the \"auto-top\" feature?", "label": "automatic_top_up", "source_intent": "automatic_top_up", "pool": "known"}
+{"id": "m0516", "text": "For some reason my account's been charged an extra dollar.", "label": "extra_charge_on_statement", "source_intent": "extra_charge_on_statement", "pool": "known"}
+{"id": "m0517", "text": "Using an ATM caused me to incur an additional fee. Why?", "label": "cash_withdrawal_charge", "source_intent": "cash_withdrawal_charge", "pool": "known"}
+{"id": "m0518", "text": "My cash in the ATM is still pending", "label": "pending_cash_withdrawal", "source_intent": "pending_cash_withdrawal", "pool": "known"}
+{"id": "m0519", "text": "Where are the locations of ATMs that accept this card?", "label": "atm_support", "source_intent": "atm_support", "pool": "known"}
+{"id": "m0520", "text": "For what reason was my transfer declined?", "label": "declined_transfer", "source_intent": "declined_transfer", "pool": "known"}
+{"id": "m0521", "text": "I made a deposit of cash and check that has not been added to my balance.", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_intent": "balance_not_updated_after_cheque_or_cash_deposit", "pool": "known"}
+{"id": "m0522", "text": "Has the check I deposited cleared to I can get the cash?", "label": "balance_not_updated_after_cheque_or_cash_deposit", "source_intent": "balance_not_updated_after_cheque_or_cash_deposit", "pool": "known"}
+{"id": "m0523", "text": "how do i get a virtual card for one time use", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0524", "text": "Is there a limit on top-ups?", "label": "top_up_limits", "source_intent": "top_up_limits", "pool": "known"}
+{"id": "m0525", "text": "The exchange rate would be?", "label": "exchange_rate", "source_intent": "exchange_rate", "pool": "known"}
+{"id": "m0526", "text": "Do you accept other currencies besides US Dollars?", "label": "supported_cards_and_currencies", "source_intent": "supported_cards_and_currencies", "pool": "known"}
+{"id": "m0527", "text": "Are there any fees for adding money with an international card?", "label": "top_up_by_card_charge", "source_intent": "top_up_by_card_charge", "pool": "known"}
+{"id": "m0528", "text": "How did you come up with your exchange rates?", "label": "exchange_rate", "source_intent": "exchange_rate", "pool": "known"}
+{"id": "m0529", "text": "Can I unblock my card using the app?", "label": "pin_blocked", "source_intent": "pin_blocked", "pool": "known"}
+{"id": "m0530", "text": "virtual card is not working for me", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0531", "text": "how secure is a disposable virtual card", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0532", "text": "How long does a transfer take from the point it's sent, to the point it arrives in my account?", "label": "transfer_timing", "source_intent": "transfer_timing", "pool": "known"}
+{"id": "m0533", "text": "Are my friends able to top up my account?", "label": "topping_up_by_card", "source_intent": "topping_up_by_card", "pool": "known"}
+{"id": "m0534", "text": "When are cards delivered?", "label": "card_delivery_estimate", "source_intent": "card_delivery_estimate", "pool": "known"}
+{"id": "m0535", "text": "Can I top up by cheque?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0536", "text": "How can I get my physical card to work?", "label": "card_not_working", "source_intent": "card_not_working", "pool": "known"}
+{"id": "m0537", "text": "How old do I need to be to open an account?", "label": "age_limit", "source_intent": "age_limit", "pool": "known"}
+{"id": "m0538", "text": "Why was the exchange rate incorrect for an item I recently bought?", "label": "card_payment_wrong_exchange_rate", "source_intent": "card_payment_wrong_exchange_rate", "pool": "known"}
+{"id": "m0539", "text": "I want to reverse a purchase. Can I cancel it?", "label": "request_refund", "source_intent": "request_refund", "pool": "known"}
+{"id": "m0540", "text": "Do you accept checks?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0541", "text": "Can I use my Apple Watch to to top up?", "label": "apple_pay_or_google_pay", "source_intent": "apple_pay_or_google_pay", "pool": "known"}
+{"id": "m0542", "text": "When will my transfer be available in my account.", "label": "balance_not_updated_after_bank_transfer", "source_intent": "balance_not_updated_after_bank_transfer", "pool": "known"}
+{"id": "m0543", "text": "I payed with a card and was charged an extra fee", "label": "card_payment_fee_charged", "source_intent": "card_payment_fee_charged", "pool": "known"}
+{"id": "m0544", "text": "What is the purpose for the identity check", "label": "why_verify_identity", "source_intent": "why_verify_identity", "pool": "known"}
+{"id": "m0545", "text": "There is an incoming payment into my account, but it is deactivated. Will they still be processed?", "label": "fiat_currency_support", "source_intent": "fiat_currency_support", "pool": "known"}
+{"id": "m0546", "text": "Can you provide a reason as to why my transfer did not work?", "label": "failed_transfer", "source_intent": "failed_transfer", "pool": "known"}
+{"id": "m0547", "text": "I bought an item and noticed the exchange rate was not correct.", "label": "card_payment_wrong_exchange_rate", "source_intent": "card_payment_wrong_exchange_rate", "pool": "known"}
+{"id": "m0548", "text": "How long can an EU transfer take?", "label": "pending_transfer", "source_intent": "pending_transfer", "pool": "known"}
+{"id": "m0549", "text": "Problems with top up", "label": "top_up_failed", "source_intent": "top_up_failed", "pool": "known"}
+{"id": "m0550", "text": "Why is my top-up still pending?", "label": "pending_top_up", "source_intent": "pending_top_up", "pool": "known"}
+{"id": "m0551", "text": "Why is there an extra 1 pound charge on my card?", "label": "extra_charge_on_statement", "source_intent": "extra_charge_on_statement", "pool": "known"}
+{"id": "m0552", "text": "How long does it take to process transfers from Europe?", "label": "transfer_timing", "source_intent": "transfer_timing", "pool": "known"}
+{"id": "m0553", "text": "How can I speed up a transfer?  Mine is pending.", "label": "pending_transfer", "source_intent": "pending_transfer", "pool": "known"}
+{"id": "m0554", "text": "I have exceeded the number of times I can try my PIN", "label": "pin_blocked", "source_intent": "pin_blocked", "pool": "known"}
+{"id": "m0555", "text": "My card is gone I think it was stolen", "label": "lost_or_stolen_card", "source_intent": "lost_or_stolen_card", "pool": "known"}
+{"id": "m0556", "text": "I purchased an item and the exchange rate I was given was incorrect.", "label": "card_payment_wrong_exchange_rate", "source_intent": "card_payment_wrong_exchange_rate", "pool": "known"}
+{"id": "m0557", "text": "I bought something in a foreign currency but the rate applied is wrong!", "label": "card_payment_wrong_exchange_rate", "source_intent": "card_payment_wrong_exchange_rate", "pool": "known"}
+{"id": "m0558", "text": "I tried using my card and it kept getting declined, Why?", "label": "declined_card_payment", "source_intent": "declined_card_payment", "pool": "known"}
+{"id": "m0559", "text": "what are exchange rates", "label": "exchange_rate", "source_intent": "exchange_rate", "pool": "known"}
+{"id": "m0560", "text": "I can't pull my card out of the ATM. Help me.", "label": "card_swallowed", "source_intent": "card_swallowed", "pool": "known"}
+{"id": "m0561", "text": "I'm not sure why I was charged an extra fee for transferring funds.", "label": "transfer_fee_charged", "source_intent": "transfer_fee_charged", "pool": "known"}
+{"id": "m0562", "text": "Show me how to change my pin?", "label": "change_pin", "source_intent": "change_pin", "pool": "known"}
+{"id": "m0563", "text": "If you send me more cards, are there any charges?", "label": "getting_spare_card", "source_intent": "getting_spare_card", "pool": "known"}
+{"id": "m0564", "text": "What is the source of my money?", "label": "verify_source_of_funds", "source_intent": "verify_source_of_funds", "pool": "known"}
+{"id": "m0565", "text": "What would be the reason there's an extra fee on my statement?", "label": "extra_charge_on_statement", "source_intent": "extra_charge_on_statement", "pool": "known"}
+{"id": "m0566", "text": "What methods can I use to top up my account?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0567", "text": "My funding to my card didn't go through.", "label": "top_up_failed", "source_intent": "top_up_failed", "pool": "known"}
+{"id": "m0568", "text": "There is a fraudulent charge on my statement.", "label": "card_payment_not_recognised", "source_intent": "card_payment_not_recognised", "pool": "known"}
+{"id": "m0569", "text": "why couldn't I get cash in the ATM?", "label": "declined_cash_withdrawal", "source_intent": "declined_cash_withdrawal", "pool": "known"}
+{"id": "m0570", "text": "How do I know which ATMs will accept this card?", "label": "atm_support", "source_intent": "atm_support", "pool": "known"}
+{"id": "m0571", "text": "I got less cash than the one I specified in the ATM", "label": "wrong_amount_of_cash_received", "source_intent": "wrong_amount_of_cash_received", "pool": "known"}
+{"id": "m0572", "text": "The app wouldn't accept my top up.", "label": "top_up_reverted", "source_intent": "top_up_reverted", "pool": "known"}
+{"id": "m0573", "text": "Where's the best place to get a disposable virtual card?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0574", "text": "When getting my ID checked, what are the steps involved?", "label": "verify_my_identity", "source_intent": "verify_my_identity", "pool": "known"}
+{"id": "m0575", "text": "Is it possible to give a second card for this account to my daughter?", "label": "getting_spare_card", "source_intent": "getting_spare_card", "pool": "known"}
+{"id": "m0576", "text": "How can i check if my card is working?", "label": "card_not_working", "source_intent": "card_not_working", "pool": "known"}
+{"id": "m0577", "text": "How fast can you deliver?", "label": "card_delivery_estimate", "source_intent": "card_delivery_estimate", "pool": "known"}
+{"id": "m0578", "text": "I transferred some money but it is yet to arrive.", "label": "balance_not_updated_after_bank_transfer", "source_intent": "balance_not_updated_after_bank_transfer", "pool": "known"}
+{"id": "m0579", "text": "My payment has been declined, I thought this issue was fixed!", "label": "declined_card_payment", "source_intent": "declined_card_payment", "pool": "known"}
+{"id": "m0580", "text": "What should I do if I lost my card?", "label": "lost_or_stolen_card", "source_intent": "lost_or_stolen_card", "pool": "known"}
+{"id": "m0581", "text": "Are there any limits to how many disposable cards I can use?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0582", "text": "Is there any place I cannot use my card?", "label": "card_acceptance", "source_intent": "card_acceptance", "pool": "known"}
+{"id": "m0583", "text": "My beneficiary is not allowed, please may I have answer as to why this is?", "label": "beneficiary_not_allowed", "source_intent": "beneficiary_not_allowed", "pool": "known"}
+{"id": "m0584", "text": "I didn't receive all the cash I asked for", "label": "wrong_amount_of_cash_received", "source_intent": "wrong_amount_of_cash_received", "pool": "known"}
+{"id": "m0585", "text": "I got my new card. How do I activate it?", "label": "activate_my_card", "source_intent": "activate_my_card", "pool": "known"}
+{"id": "m0586", "text": "Why is my top-up still outstanding?", "label": "pending_top_up", "source_intent": "pending_top_up", "pool": "known"}
+{"id": "m0587", "text": "Is it acceptable to use my card anywhere?", "label": "card_acceptance", "source_intent": "card_acceptance", "pool": "known"}
+{"id": "m0588", "text": "Why isn't my top up working using my saved American Express in ApplePay?", "label": "apple_pay_or_google_pay", "source_intent": "apple_pay_or_google_pay", "pool": "known"}
+{"id": "m0589", "text": "Why were there additional charges when transferring?", "label": "transfer_fee_charged", "source_intent": "transfer_fee_charged", "pool": "known"}
+{"id": "m0590", "text": "Can I reactivate my PIN?", "label": "pin_blocked", "source_intent": "pin_blocked", "pool": "known"}
+{"id": "m0591", "text": "I need to reorder my virtual card!", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0592", "text": "I made a transaction but did it to the wrong account.", "label": "cancel_transfer", "source_intent": "cancel_transfer", "pool": "known"}
+{"id": "m0593", "text": "Will I get charged for topping off my card?", "label": "top_up_by_card_charge", "source_intent": "top_up_by_card_charge", "pool": "known"}
+{"id": "m0594", "text": "It will be fine to use at any establishment that accepts Mastercard.", "label": "card_acceptance", "source_intent": "card_acceptance", "pool": "known"}
+{"id": "m0595", "text": "How do I cancel my transfer?", "label": "cancel_transfer", "source_intent": "cancel_transfer", "pool": "known"}
+{"id": "m0596", "text": "How long does it take for a transfer?", "label": "transfer_timing", "source_intent": "transfer_timing", "pool": "known"}
+{"id": "m0597", "text": "What is the process for activating my card?", "label": "activate_my_card", "source_intent": "activate_my_card", "pool": "known"}
+{"id": "m0598", "text": "I need a new card since my old one is about to expire.", "label": "card_about_to_expire", "source_intent": "card_about_to_expire", "pool": "known"}
+{"id": "m0599", "text": "Something is wrong with my password.", "label": "passcode_forgotten", "source_intent": "passcode_forgotten", "pool": "known"}
+{"id": "m0600", "text": "Why can't I top up?", "label": "top_up_failed", "source_intent": "top_up_failed", "pool": "known"}
+{"id": "m0601", "text": "Is my card accepted everywhere?", "label": "card_acceptance", "source_intent": "card_acceptance", "pool": "known"}
+{"id": "m0602", "text": "Is there an amount limit to my top-up?", "label": "top_up_limits", "source_intent": "top_up_limits", "pool": "known"}
+{"id": "m0603", "text": "I'm trying to figure out the current exchange rate.", "label": "exchange_rate", "source_intent": "exchange_rate", "pool": "known"}
+{"id": "m0604", "text": "Where do I obtain my virtual card?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0605", "text": "Im very upset as my top-up was canceled and I have no idea why.", "label": "top_up_reverted", "source_intent": "top_up_reverted", "pool": "known"}
+{"id": "m0606", "text": "Why is my money gone right when I attempted to top up", "label": "topping_up_by_card", "source_intent": "topping_up_by_card", "pool": "known"}
+{"id": "m0607", "text": "I wasn't charged the correct amount for an item I purchased, how can I fix this?", "label": "request_refund", "source_intent": "request_refund", "pool": "known"}
+{"id": "m0608", "text": "If I need a PIN for my card, where is it located?", "label": "get_physical_card", "source_intent": "get_physical_card", "pool": "known"}
+{"id": "m0609", "text": "How can I edit my personal details?", "label": "edit_personal_details", "source_intent": "edit_personal_details", "pool": "known"}
+{"id": "m0610", "text": "I think something went wrong with my card delivery as I haven't received it yet.", "label": "card_arrival", "source_intent": "card_arrival", "pool": "known"}
+{"id": "m0611", "text": "How do I know why my card isn't working?", "label": "card_not_working", "source_intent": "card_not_working", "pool": "known"}
+{"id": "m0612", "text": "top up did not complete", "label": "pending_top_up", "source_intent": "pending_top_up", "pool": "known"}
+{"id": "m0613", "text": "Whats the delivery time to the United States?", "label": "card_delivery_estimate", "source_intent": "card_delivery_estimate", "pool": "known"}
+{"id": "m0614", "text": "How do I reset my PIN, I can't seem to use my card?", "label": "pin_blocked", "source_intent": "pin_blocked", "pool": "known"}
+{"id": "m0615", "text": "I can't see my latest bank transfer", "label": "balance_not_updated_after_bank_transfer", "source_intent": "balance_not_updated_after_bank_transfer", "pool": "known"}
+{"id": "m0616", "text": "What is the fee on my card payment?", "label": "card_payment_fee_charged", "source_intent": "card_payment_fee_charged", "pool": "known"}
+{"id": "m0617", "text": "I requested a refund and it is missing.", "label": "Refund_not_showing_up", "source_intent": "Refund_not_showing_up", "pool": "known"}
+{"id": "m0618", "text": "Can I get my paycheck through here?", "label": "receiving_money", "source_intent": "receiving_money", "pool": "known"}
+{"id": "m0619", "text": "Are there limits to top-ups?", "label": "top_up_limits", "source_intent": "top_up_limits", "pool": "known"}
+{"id": "m0620", "text": "Why is there an extra dollar charged to my account?", "label": "extra_charge_on_statement", "source_intent": "extra_charge_on_statement", "pool": "known"}
+{"id": "m0621", "text": "I tried taking money from the ATM but no money came out, but the transaction is still pending? How is this possible?", "label": "pending_cash_withdrawal", "source_intent": "pending_cash_withdrawal", "pool": "known"}
+{"id": "m0622", "text": "What is the need to verify my identity?", "label": "why_verify_identity", "source_intent": "why_verify_identity", "pool": "known"}
+{"id": "m0623", "text": "How are you determining your exchange rates?", "label": "exchange_rate", "source_intent": "exchange_rate", "pool": "known"}
+{"id": "m0624", "text": "how can i top up?", "label": "topping_up_by_card", "source_intent": "topping_up_by_card", "pool": "known"}
+{"id": "m0625", "text": "Is there any way to Auto top-up?", "label": "automatic_top_up", "source_intent": "automatic_top_up", "pool": "known"}
+{"id": "m0626", "text": "Why can't I find my PIN?", "label": "get_physical_card", "source_intent": "get_physical_card", "pool": "known"}
+{"id": "m0627", "text": "The top-up verification code is missing", "label": "verify_top_up", "source_intent": "verify_top_up", "pool": "known"}
+{"id": "m0628", "text": "do I need to verify my identity every time I log into my account?", "label": "why_verify_identity", "source_intent": "why_verify_identity", "pool": "known"}
+{"id": "m0629", "text": "Can I add money with Apple Pay?", "label": "apple_pay_or_google_pay", "source_intent": "apple_pay_or_google_pay", "pool": "known"}
+{"id": "m0630", "text": "Can you tell me what the transfer policy is?", "label": "top_up_by_bank_transfer_charge", "source_intent": "top_up_by_bank_transfer_charge", "pool": "known"}
+{"id": "m0631", "text": "Is there a reason that the ATM declined my transaction?", "label": "declined_cash_withdrawal", "source_intent": "declined_cash_withdrawal", "pool": "known"}
+{"id": "m0632", "text": "There must be an issue, why has my card been cancelled?", "label": "reverted_card_payment?", "source_intent": "reverted_card_payment?", "pool": "known"}
+{"id": "m0633", "text": "How can I use American Express to add funds to my account?", "label": "supported_cards_and_currencies", "source_intent": "supported_cards_and_currencies", "pool": "known"}
+{"id": "m0634", "text": "I have a duplicate payment showing up on the app. How do I stop myself being charged for the thing twice?", "label": "transaction_charged_twice", "source_intent": "transaction_charged_twice", "pool": "known"}
+{"id": "m0635", "text": "I need to reset my passcode. How do I do it?", "label": "passcode_forgotten", "source_intent": "passcode_forgotten", "pool": "known"}
+{"id": "m0636", "text": "I need to create several disposable cards per day.", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0637", "text": "I lost my wallet today with all my credit cards. Will you please block the card and send a replacement?", "label": "lost_or_stolen_card", "source_intent": "lost_or_stolen_card", "pool": "known"}
+{"id": "m0638", "text": "Does it cost anything for exchanges?", "label": "exchange_charge", "source_intent": "exchange_charge", "pool": "known"}
+{"id": "m0639", "text": "How can I top up with this cheque I got?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0640", "text": "If I make a top-up are there charges applied?", "label": "top_up_by_bank_transfer_charge", "source_intent": "top_up_by_bank_transfer_charge", "pool": "known"}
+{"id": "m0641", "text": "Can you unlock my pin? I think I entered the wrong pin too many times.", "label": "pin_blocked", "source_intent": "pin_blocked", "pool": "known"}
+{"id": "m0642", "text": "I just purchased a disposable virtual card. Am I able to use it for online purchases immediately?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0643", "text": "I would like to add money to my account through my American Express.", "label": "supported_cards_and_currencies", "source_intent": "supported_cards_and_currencies", "pool": "known"}
+{"id": "m0644", "text": "My disposable virtual card has been rejected by the merchant earlier today. What should I do?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0645", "text": "Should i reinstall the payment app?", "label": "contactless_not_working", "source_intent": "contactless_not_working", "pool": "known"}
+{"id": "m0646", "text": "How come I was charged extra when I withdrew cash?", "label": "cash_withdrawal_charge", "source_intent": "cash_withdrawal_charge", "pool": "known"}
+{"id": "m0647", "text": "help me obtain a virtual card", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0648", "text": "I don't understand how to top up my account, can you please explain the process?", "label": "transfer_into_account", "source_intent": "transfer_into_account", "pool": "known"}
+{"id": "m0649", "text": "My account has a weird withdrawal.", "label": "cash_withdrawal_not_recognised", "source_intent": "cash_withdrawal_not_recognised", "pool": "known"}
+{"id": "m0650", "text": "I am awaiting my refund", "label": "Refund_not_showing_up", "source_intent": "Refund_not_showing_up", "pool": "known"}
+{"id": "m0651", "text": "There is a payment in the App that is not mine.", "label": "card_payment_not_recognised", "source_intent": "card_payment_not_recognised", "pool": "known"}
+{"id": "m0652", "text": "My card doesn't accept any transaction at all. What's wrong??", "label": "card_not_working", "source_intent": "card_not_working", "pool": "known"}
+{"id": "m0653", "text": "I thought cash withdrawals didn't have a fee", "label": "cash_withdrawal_charge", "source_intent": "cash_withdrawal_charge", "pool": "known"}
+{"id": "m0654", "text": "My card payment did not work.", "label": "declined_card_payment", "source_intent": "declined_card_payment", "pool": "known"}
+{"id": "m0655", "text": "You keep declining my transfers? It's always been working really well so far, but when I tried to buy something just now the card got declined. I tried couple times already but same thing.", "label": "declined_transfer", "source_intent": "declined_transfer", "pool": "known"}
+{"id": "m0656", "text": "I'd rather not verify my identity.", "label": "why_verify_identity", "source_intent": "why_verify_identity", "pool": "known"}
+{"id": "m0657", "text": "I need to change my PIN.", "label": "change_pin", "source_intent": "change_pin", "pool": "known"}
+{"id": "m0658", "text": "Why is my balance the same?  I processed a transfer.", "label": "balance_not_updated_after_bank_transfer", "source_intent": "balance_not_updated_after_bank_transfer", "pool": "known"}
+{"id": "m0659", "text": "I tried to transfer money but it said it wasn't possible? I've done this before and it worked why isn't it working now?", "label": "beneficiary_not_allowed", "source_intent": "beneficiary_not_allowed", "pool": "known"}
+{"id": "m0660", "text": "Can I used my card even if my phone has been stolen?", "label": "lost_or_stolen_phone", "source_intent": "lost_or_stolen_phone", "pool": "known"}
+{"id": "m0661", "text": "What do I do if an ATM \"stole\" my card?", "label": "card_swallowed", "source_intent": "card_swallowed", "pool": "known"}
+{"id": "m0662", "text": "Can you tell me what currency I can have?", "label": "fiat_currency_support", "source_intent": "fiat_currency_support", "pool": "known"}
+{"id": "m0663", "text": "transaction failed?", "label": "transfer_not_received_by_recipient", "source_intent": "transfer_not_received_by_recipient", "pool": "known"}
+{"id": "m0664", "text": "What age do I have to be?", "label": "age_limit", "source_intent": "age_limit", "pool": "known"}
+{"id": "m0665", "text": "How long will it take for my transferred money to show up?", "label": "balance_not_updated_after_bank_transfer", "source_intent": "balance_not_updated_after_bank_transfer", "pool": "known"}
+{"id": "m0666", "text": "Can I link another card to my account?", "label": "card_linking", "source_intent": "card_linking", "pool": "known"}
+{"id": "m0667", "text": "Is this where I order a virtual card?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0668", "text": "Can I exchange currencies with this app?", "label": "exchange_via_app", "source_intent": "exchange_via_app", "pool": "known"}
+{"id": "m0669", "text": "I did not get the right amount of money when I used a different country's currency.", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_intent": "wrong_exchange_rate_for_cash_withdrawal", "pool": "known"}
+{"id": "m0670", "text": "Can this app help me exchange currencies?", "label": "exchange_via_app", "source_intent": "exchange_via_app", "pool": "known"}
+{"id": "m0671", "text": "Why am I being charged twice?", "label": "transaction_charged_twice", "source_intent": "transaction_charged_twice", "pool": "known"}
+{"id": "m0672", "text": "Can you help with a transfer to an account", "label": "beneficiary_not_allowed", "source_intent": "beneficiary_not_allowed", "pool": "known"}
+{"id": "m0673", "text": "There is a payment that is not mine.", "label": "card_payment_not_recognised", "source_intent": "card_payment_not_recognised", "pool": "known"}
+{"id": "m0674", "text": "I think my top up did not work", "label": "top_up_failed", "source_intent": "top_up_failed", "pool": "known"}
+{"id": "m0675", "text": "Why do you need to know so much about me", "label": "why_verify_identity", "source_intent": "why_verify_identity", "pool": "known"}
+{"id": "m0676", "text": "Is there a limit when using auto top-up?", "label": "automatic_top_up", "source_intent": "automatic_top_up", "pool": "known"}
+{"id": "m0677", "text": "Why are my payments showing pending?", "label": "pending_card_payment", "source_intent": "pending_card_payment", "pool": "known"}
+{"id": "m0678", "text": "The application reverted my top-up.", "label": "top_up_reverted", "source_intent": "top_up_reverted", "pool": "known"}
+{"id": "m0679", "text": "I am waiting for my card to arrive.", "label": "card_delivery_estimate", "source_intent": "card_delivery_estimate", "pool": "known"}
+{"id": "m0680", "text": "How do I retrieve my card from the machine?", "label": "card_swallowed", "source_intent": "card_swallowed", "pool": "known"}
+{"id": "m0681", "text": "How does a transfer work?", "label": "transfer_into_account", "source_intent": "transfer_into_account", "pool": "known"}
+{"id": "m0682", "text": "Hello I changed my mind and really need a refund on one of things I bought recently. Can you please cancel the transaction and get my money back. Please it's urgent.", "label": "request_refund", "source_intent": "request_refund", "pool": "known"}
+{"id": "m0683", "text": "I thought cash withdrawals were free? Why have I been charged a fee? Also, how much is this fee?", "label": "cash_withdrawal_charge", "source_intent": "cash_withdrawal_charge", "pool": "known"}
+{"id": "m0684", "text": "Am I allowed to use any card to make a payment?", "label": "visa_or_mastercard", "source_intent": "visa_or_mastercard", "pool": "known"}
+{"id": "m0685", "text": "I cannot locate the card PIN.", "label": "get_physical_card", "source_intent": "get_physical_card", "pool": "known"}
+{"id": "m0686", "text": "When trying to get more than one card is there a extra amount that needs to be paid?", "label": "getting_spare_card", "source_intent": "getting_spare_card", "pool": "known"}
+{"id": "m0687", "text": "How do I use contactless payments?", "label": "contactless_not_working", "source_intent": "contactless_not_working", "pool": "known"}
+{"id": "m0688", "text": "I need help with activating my card", "label": "activate_my_card", "source_intent": "activate_my_card", "pool": "known"}
+{"id": "m0689", "text": "I found a charge for a direct debit that was not made by me.", "label": "direct_debit_payment_not_recognised", "source_intent": "direct_debit_payment_not_recognised", "pool": "known"}
+{"id": "m0690", "text": "Is it possible to make several disposable cards in a day?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0691", "text": "Is it possible to have both a Visa and a Mastercard from you?", "label": "visa_or_mastercard", "source_intent": "visa_or_mastercard", "pool": "known"}
+{"id": "m0692", "text": "What's the minimum age for opening an account?", "label": "age_limit", "source_intent": "age_limit", "pool": "known"}
+{"id": "m0693", "text": "Can I make many disposable cards per day?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0694", "text": "I don't recognise a card payment", "label": "card_payment_not_recognised", "source_intent": "card_payment_not_recognised", "pool": "known"}
+{"id": "m0695", "text": "How many cards can I have for one account?", "label": "getting_spare_card", "source_intent": "getting_spare_card", "pool": "known"}
+{"id": "m0696", "text": "It seems I was overcharged when I used an ATM while on vacation. If I knew about your fees in advance I sure would have gone somewhere else.", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_intent": "wrong_exchange_rate_for_cash_withdrawal", "pool": "known"}
+{"id": "m0697", "text": "As for limits are top ups included?", "label": "top_up_limits", "source_intent": "top_up_limits", "pool": "known"}
+{"id": "m0698", "text": "How do I track my card?", "label": "card_arrival", "source_intent": "card_arrival", "pool": "known"}
+{"id": "m0699", "text": "how does a virtual card work", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0700", "text": "Why are there limits on auto top-up?", "label": "automatic_top_up", "source_intent": "automatic_top_up", "pool": "known"}
+{"id": "m0701", "text": "Can i change my PIN at the ATM?", "label": "change_pin", "source_intent": "change_pin", "pool": "known"}
+{"id": "m0702", "text": "what does pending mean?", "label": "pending_card_payment", "source_intent": "pending_card_payment", "pool": "known"}
+{"id": "m0703", "text": "I've tried looking for the auto-top up option on your website and I can't seem to find it. Can you help me?", "label": "automatic_top_up", "source_intent": "automatic_top_up", "pool": "known"}
+{"id": "m0704", "text": "Your top-up function isn't working, it still says pending even though I know my card works.", "label": "pending_top_up", "source_intent": "pending_top_up", "pool": "known"}
+{"id": "m0705", "text": "Where can I see the refund in my account", "label": "Refund_not_showing_up", "source_intent": "Refund_not_showing_up", "pool": "known"}
+{"id": "m0706", "text": "There is a payment that is not mine in the app.  Please advise/", "label": "card_payment_not_recognised", "source_intent": "card_payment_not_recognised", "pool": "known"}
+{"id": "m0707", "text": "What is this \u20ac1 fee in my statement?", "label": "extra_charge_on_statement", "source_intent": "extra_charge_on_statement", "pool": "known"}
+{"id": "m0708", "text": "My contactless payments have not been completed successfully.", "label": "contactless_not_working", "source_intent": "contactless_not_working", "pool": "known"}
+{"id": "m0709", "text": "Where can I obtain my virtual card?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0710", "text": "I purchased something in a foreign currency but the rate applied is wrong", "label": "card_payment_wrong_exchange_rate", "source_intent": "card_payment_wrong_exchange_rate", "pool": "known"}
+{"id": "m0711", "text": "How long will it take to activate my new card?", "label": "activate_my_card", "source_intent": "activate_my_card", "pool": "known"}
+{"id": "m0712", "text": "It looks like this week I was double charged for a couple things. Is there any way that you can look into this for me and return the double charged items back to my card?", "label": "transaction_charged_twice", "source_intent": "transaction_charged_twice", "pool": "known"}
+{"id": "m0713", "text": "What countries are you currently in?", "label": "country_support", "source_intent": "country_support", "pool": "known"}
+{"id": "m0714", "text": "How do disposable cards work?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0715", "text": "I just finished sending money, but it's not logging on the recipient side.", "label": "transfer_not_received_by_recipient", "source_intent": "transfer_not_received_by_recipient", "pool": "known"}
+{"id": "m0716", "text": "Why would I have a pending payment?", "label": "pending_card_payment", "source_intent": "pending_card_payment", "pool": "known"}
+{"id": "m0717", "text": "How do I avoid getting charged a fee on my card?", "label": "card_payment_fee_charged", "source_intent": "card_payment_fee_charged", "pool": "known"}
+{"id": "m0718", "text": "Why is my withdrawal still pending?", "label": "pending_cash_withdrawal", "source_intent": "pending_cash_withdrawal", "pool": "known"}
+{"id": "m0719", "text": "In terms of holding and exchange, what fiat currencies do you use.", "label": "fiat_currency_support", "source_intent": "fiat_currency_support", "pool": "known"}
+{"id": "m0720", "text": "I am not able to use the app since I forgot my phone at the hotel I was staying at.", "label": "lost_or_stolen_phone", "source_intent": "lost_or_stolen_phone", "pool": "known"}
+{"id": "m0721", "text": "I want a card. What is the procedure?", "label": "order_physical_card", "source_intent": "order_physical_card", "pool": "known"}
+{"id": "m0722", "text": "What happens if the ATM doesn't give me back my card?", "label": "card_swallowed", "source_intent": "card_swallowed", "pool": "known"}
+{"id": "m0723", "text": "Is there an option to have a virtual card?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0724", "text": "Is there a limit to how many transactions I can make on one disposable card?", "label": "other", "source_intent": "disposable_card_limits", "pool": "new_product"}
+{"id": "m0725", "text": "What is the source of my available funds?", "label": "verify_source_of_funds", "source_intent": "verify_source_of_funds", "pool": "known"}
+{"id": "m0726", "text": "I'd like to know why my top-up was canceled please.", "label": "top_up_reverted", "source_intent": "top_up_reverted", "pool": "known"}
+{"id": "m0727", "text": "I no longer live at my address on file, how do I change it?", "label": "edit_personal_details", "source_intent": "edit_personal_details", "pool": "known"}
+{"id": "m0728", "text": "The account transfer I was trying to do failed.", "label": "beneficiary_not_allowed", "source_intent": "beneficiary_not_allowed", "pool": "known"}
+{"id": "m0729", "text": "I double checked that I have the correct account details , they're right for sure. Transfer is still pending since forever. What should be done now?", "label": "pending_transfer", "source_intent": "pending_transfer", "pool": "known"}
+{"id": "m0730", "text": "The app said I withdrew cash at an ATM and I didn't", "label": "cash_withdrawal_not_recognised", "source_intent": "cash_withdrawal_not_recognised", "pool": "known"}
+{"id": "m0731", "text": "Where are the options to top up with a cheque on my account?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0732", "text": "Is the system down? I've been trying to do a transfer and have failed?", "label": "failed_transfer", "source_intent": "failed_transfer", "pool": "known"}
+{"id": "m0733", "text": "How do I link this new card?", "label": "card_linking", "source_intent": "card_linking", "pool": "known"}
+{"id": "m0734", "text": "What is the process for using my credit card to transfer money?", "label": "topping_up_by_card", "source_intent": "topping_up_by_card", "pool": "known"}
+{"id": "m0735", "text": "I need to transfer funds into my account. How can I do this?", "label": "transfer_into_account", "source_intent": "transfer_into_account", "pool": "known"}
+{"id": "m0736", "text": "I cannot make transactions with my virtual card.", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0737", "text": "I am still waiting for my card after 1 week.  Is this ok?", "label": "card_arrival", "source_intent": "card_arrival", "pool": "known"}
+{"id": "m0738", "text": "Hi, I was trying to use my card but it was declining by ATM. I have cross checked with two different ATMs but i was facing the same issue. Could you please check my account.", "label": "declined_cash_withdrawal", "source_intent": "declined_cash_withdrawal", "pool": "known"}
+{"id": "m0739", "text": "Since my card is about to expire, I need a new one.", "label": "card_about_to_expire", "source_intent": "card_about_to_expire", "pool": "known"}
+{"id": "m0740", "text": "price of physical card", "label": "order_physical_card", "source_intent": "order_physical_card", "pool": "known"}
+{"id": "m0741", "text": "I requested a refund from a store but it hasn't arrived.", "label": "Refund_not_showing_up", "source_intent": "Refund_not_showing_up", "pool": "known"}
+{"id": "m0742", "text": "What us the fee to transfer money from my bank?", "label": "top_up_by_bank_transfer_charge", "source_intent": "top_up_by_bank_transfer_charge", "pool": "known"}
+{"id": "m0743", "text": "How do I go about activating my new card?", "label": "activate_my_card", "source_intent": "activate_my_card", "pool": "known"}
+{"id": "m0744", "text": "My card has been compromised", "label": "compromised_card", "source_intent": "compromised_card", "pool": "known"}
+{"id": "m0745", "text": "Can I send a cheque to do my top ups?", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0746", "text": "So, I am a new customer and attempted to top up for the very first time today. It's already been pending for half an hour and doesn't seem to be working. I need to please get this fixed.", "label": "pending_top_up", "source_intent": "pending_top_up", "pool": "known"}
+{"id": "m0747", "text": "I need a card, but I'm in the US at the moment.", "label": "country_support", "source_intent": "country_support", "pool": "known"}
+{"id": "m0748", "text": "I may have a fraud charge on my debit statement.", "label": "direct_debit_payment_not_recognised", "source_intent": "direct_debit_payment_not_recognised", "pool": "known"}
+{"id": "m0749", "text": "I lost my phone!", "label": "lost_or_stolen_phone", "source_intent": "lost_or_stolen_phone", "pool": "known"}
+{"id": "m0750", "text": "Can you look at my account ans see why my card was declined", "label": "declined_card_payment", "source_intent": "declined_card_payment", "pool": "known"}
+{"id": "m0751", "text": "I thought I was going to get a virtual card but I haven't received it yet, how can we resolve this?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0752", "text": "Can I give my friends access to my account so they can top it up for me?", "label": "topping_up_by_card", "source_intent": "topping_up_by_card", "pool": "known"}
+{"id": "m0753", "text": "Can I reactivate my lost card that I found this morning in my jacket pocket?", "label": "card_linking", "source_intent": "card_linking", "pool": "known"}
+{"id": "m0754", "text": "Can you assist me with unblocking my PIN? I put it in wrong too many times.", "label": "pin_blocked", "source_intent": "pin_blocked", "pool": "known"}
+{"id": "m0755", "text": "My app says that I received cash from an ATM and I didn't.", "label": "cash_withdrawal_not_recognised", "source_intent": "cash_withdrawal_not_recognised", "pool": "known"}
+{"id": "m0756", "text": "Do you have any restrictions to my top-up?", "label": "top_up_limits", "source_intent": "top_up_limits", "pool": "known"}
+{"id": "m0757", "text": "Is there a way to make my old card usable with the app?", "label": "card_linking", "source_intent": "card_linking", "pool": "known"}
+{"id": "m0758", "text": "What is going on? My top-up is still pending. I use your system all the time but now it is just showing as pending.", "label": "pending_top_up", "source_intent": "pending_top_up", "pool": "known"}
+{"id": "m0759", "text": "How long for money transfer to show?", "label": "pending_transfer", "source_intent": "pending_transfer", "pool": "known"}
+{"id": "m0760", "text": "Is there an auto top-up option?", "label": "automatic_top_up", "source_intent": "automatic_top_up", "pool": "known"}
+{"id": "m0761", "text": "I'm looking for the option to top up by cheque.", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0762", "text": "I need a fast transfer from China?  How fast will it be?", "label": "transfer_timing", "source_intent": "transfer_timing", "pool": "known"}
+{"id": "m0763", "text": "Is a non-electronic card available as well", "label": "order_physical_card", "source_intent": "order_physical_card", "pool": "known"}
+{"id": "m0764", "text": "What is the maximum I can transfer before I incur fees?", "label": "transfer_fee_charged", "source_intent": "transfer_fee_charged", "pool": "known"}
+{"id": "m0765", "text": "I lost my phone and would like to freeze my accounts.", "label": "lost_or_stolen_phone", "source_intent": "lost_or_stolen_phone", "pool": "known"}
+{"id": "m0766", "text": "areas card is accpeted", "label": "card_acceptance", "source_intent": "card_acceptance", "pool": "known"}
+{"id": "m0767", "text": "How do I transfer money to my account?", "label": "transfer_into_account", "source_intent": "transfer_into_account", "pool": "known"}
+{"id": "m0768", "text": "I want a virtual card!", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0769", "text": "Where can I reset the passcode?", "label": "passcode_forgotten", "source_intent": "passcode_forgotten", "pool": "known"}
+{"id": "m0770", "text": "When should I expect to see my transfer hit my account?", "label": "transfer_timing", "source_intent": "transfer_timing", "pool": "known"}
+{"id": "m0771", "text": "got married and need to change name", "label": "edit_personal_details", "source_intent": "edit_personal_details", "pool": "known"}
+{"id": "m0772", "text": "is there a way to do top up with cash deposit", "label": "other", "source_intent": "top_up_by_cash_or_cheque", "pool": "new_product"}
+{"id": "m0773", "text": "Nothing goes through on my card.", "label": "card_not_working", "source_intent": "card_not_working", "pool": "known"}
+{"id": "m0774", "text": "How are exchange rates calculated?", "label": "exchange_rate", "source_intent": "exchange_rate", "pool": "known"}
+{"id": "m0775", "text": "Where do I need to live to get support?", "label": "country_support", "source_intent": "country_support", "pool": "known"}
+{"id": "m0776", "text": "Can you give me information about verification code?", "label": "verify_top_up", "source_intent": "verify_top_up", "pool": "known"}
+{"id": "m0777", "text": "So what about the card PIN?", "label": "get_physical_card", "source_intent": "get_physical_card", "pool": "known"}
+{"id": "m0778", "text": "Can I use Apple Pay to top up?", "label": "apple_pay_or_google_pay", "source_intent": "apple_pay_or_google_pay", "pool": "known"}
+{"id": "m0779", "text": "Do you have to order a new card before your current card expires?", "label": "card_about_to_expire", "source_intent": "card_about_to_expire", "pool": "known"}
+{"id": "m0780", "text": "I wish to close my account. I do not like the service you provide.", "label": "terminate_account", "source_intent": "terminate_account", "pool": "known"}
+{"id": "m0781", "text": "Is there any way to cancel a transfer?", "label": "cancel_transfer", "source_intent": "cancel_transfer", "pool": "known"}
+{"id": "m0782", "text": "Why can't I see a recent refund in my statement?", "label": "Refund_not_showing_up", "source_intent": "Refund_not_showing_up", "pool": "known"}
+{"id": "m0783", "text": "What can I do about some payments on my card I didn't make.  Please put a freeze on my card till we can figure this out.", "label": "card_payment_not_recognised", "source_intent": "card_payment_not_recognised", "pool": "known"}
+{"id": "m0784", "text": "Where can I find a virtual card?", "label": "other", "source_intent": "getting_virtual_card", "pool": "new_product"}
+{"id": "m0785", "text": "I like to Mastercard rather than Visa.", "label": "visa_or_mastercard", "source_intent": "visa_or_mastercard", "pool": "known"}
+{"id": "m0786", "text": "So the transfer finally worked but now it's been pending for quite a long time. How long do you expect me to wait for it? It's quite urgent", "label": "pending_transfer", "source_intent": "pending_transfer", "pool": "known"}
+{"id": "m0787", "text": "Salary in GBP has been received, does it need to be configured elsewhere?", "label": "receiving_money", "source_intent": "receiving_money", "pool": "known"}
+{"id": "m0788", "text": "Can I open an account for a child?", "label": "age_limit", "source_intent": "age_limit", "pool": "known"}
+{"id": "m0789", "text": "I need help getting the virtual card to work.", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0790", "text": "I made a bank transfer a couple of hours ago from my UK account.  It hasn't appeared, can you check to make sure it went through?", "label": "balance_not_updated_after_bank_transfer", "source_intent": "balance_not_updated_after_bank_transfer", "pool": "known"}
+{"id": "m0791", "text": "app does not recognize me", "label": "unable_to_verify_identity", "source_intent": "unable_to_verify_identity", "pool": "known"}
+{"id": "m0792", "text": "If I need more cards, are there any fees?", "label": "getting_spare_card", "source_intent": "getting_spare_card", "pool": "known"}
+{"id": "m0793", "text": "Which ATMs accept this placard ?", "label": "atm_support", "source_intent": "atm_support", "pool": "known"}
+{"id": "m0794", "text": "I bought something but now I would like a refund. How do I do that?", "label": "request_refund", "source_intent": "request_refund", "pool": "known"}
+{"id": "m0795", "text": "how much can i top up?", "label": "top_up_limits", "source_intent": "top_up_limits", "pool": "known"}
+{"id": "m0796", "text": "The money would not transfer to a beneficiary.", "label": "beneficiary_not_allowed", "source_intent": "beneficiary_not_allowed", "pool": "known"}
+{"id": "m0797", "text": "When does the money get transferred to my account", "label": "transfer_timing", "source_intent": "transfer_timing", "pool": "known"}
+{"id": "m0798", "text": "What do I do if it says my card payment has been cancelled?", "label": "reverted_card_payment?", "source_intent": "reverted_card_payment?", "pool": "known"}
+{"id": "m0799", "text": "I checked the exchange rate when I withdrew cash. But the actual rate that you applied was different.", "label": "wrong_exchange_rate_for_cash_withdrawal", "source_intent": "wrong_exchange_rate_for_cash_withdrawal", "pool": "known"}
+{"id": "m0800", "text": "What do I do to get a disposable virtual card?", "label": "other", "source_intent": "get_disposable_virtual_card", "pool": "new_product"}
+{"id": "m0801", "text": "I am getting continuous failure for all my transfers. I have cross checked each recipient detail again and again and everything is correct.", "label": "declined_transfer", "source_intent": "declined_transfer", "pool": "known"}
+{"id": "m0802", "text": "What is the reason that my card payment was cancelled?", "label": "reverted_card_payment?", "source_intent": "reverted_card_payment?", "pool": "known"}
+{"id": "m0803", "text": "Why would an ATM swallow my card?", "label": "card_swallowed", "source_intent": "card_swallowed", "pool": "known"}
+{"id": "m0804", "text": "Can I resent my passcode?", "label": "passcode_forgotten", "source_intent": "passcode_forgotten", "pool": "known"}
+{"id": "m0805", "text": "I want this amount reversed out of my account.", "label": "request_refund", "source_intent": "request_refund", "pool": "known"}
+{"id": "m0806", "text": "Are there ways to transfer money into my account?", "label": "transfer_into_account", "source_intent": "transfer_into_account", "pool": "known"}
+{"id": "m0807", "text": "Can you unblock my pin after too many wrong pin attempts?", "label": "pin_blocked", "source_intent": "pin_blocked", "pool": "known"}
+{"id": "m0808", "text": "I think my identity has been stolen, can you check on unauthorized charges?", "label": "compromised_card", "source_intent": "compromised_card", "pool": "known"}
+{"id": "m0809", "text": "Some of my card payments look different than where I purchased products from. Why is that?", "label": "card_payment_not_recognised", "source_intent": "card_payment_not_recognised", "pool": "known"}
+{"id": "m0810", "text": "How do I update the PIN on my account?", "label": "change_pin", "source_intent": "change_pin", "pool": "known"}
+{"id": "m0811", "text": "Do you guys accept mastercard or visa?", "label": "visa_or_mastercard", "source_intent": "visa_or_mastercard", "pool": "known"}
+{"id": "m0812", "text": "How long can I expect a transfer to pend for?", "label": "pending_transfer", "source_intent": "pending_transfer", "pool": "known"}
+{"id": "m0813", "text": "I made a mistake and need to cancel a transaction", "label": "cancel_transfer", "source_intent": "cancel_transfer", "pool": "known"}
+{"id": "m0814", "text": "Something is wrong with my payment account since it has been declined", "label": "declined_card_payment", "source_intent": "declined_card_payment", "pool": "known"}
+{"id": "m0815", "text": "Am I able to exchange currencies?", "label": "fiat_currency_support", "source_intent": "fiat_currency_support", "pool": "known"}
+{"id": "m0816", "text": "I need your help in deleting my account.", "label": "terminate_account", "source_intent": "terminate_account", "pool": "known"}
+{"id": "m0817", "text": "I sent my friend some money a few hours ago but she has not received it yet. She really needs it. How long does this take?", "label": "transfer_not_received_by_recipient", "source_intent": "transfer_not_received_by_recipient", "pool": "known"}
+{"id": "m0818", "text": "Can am I able to exchange currencies?", "label": "exchange_via_app", "source_intent": "exchange_via_app", "pool": "known"}
+{"id": "m0819", "text": "Is there a trick to get the disposable virtual card to work?", "label": "other", "source_intent": "virtual_card_not_working", "pool": "new_product"}
+{"id": "m0820", "text": "My work sends me all over the world, can I get a discount for all the money I have to exchange?", "label": "exchange_charge", "source_intent": "exchange_charge", "pool": "known"}

@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "lost_or_stolen_phone",
+  "confidence": "high"
+ },
+ "cost_usd": 0.00019510000000000003,
+ "input_tokens": 2,
+ "output_tokens": 84,
+ "duration_ms": 1151,
+ "wall_ms": 2265,
+ "attempts": 1,
+ "key": "f1a0fa61e73810ab",
+ "rep": 0,
+ "prompt_sha256": "6a02b692e433a0921c4f09e14a358c8a71098804e623a0bc93f47b77fc9a6c0b"
+}

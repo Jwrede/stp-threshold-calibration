@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "cash_withdrawal_charge",
+  "confidence": "high"
+ },
+ "cost_usd": 0.00026210000000000003,
+ "input_tokens": 2,
+ "output_tokens": 214,
+ "duration_ms": 1470,
+ "wall_ms": 2697,
+ "attempts": 1,
+ "key": "50d1dfe83a8212d8",
+ "rep": 0,
+ "prompt_sha256": "90ead413b3db9a99beb06fbbf700b8521f81b2ff1401d9ea945ff3fad3f57740"
+}

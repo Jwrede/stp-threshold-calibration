@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "process": "top_up_by_card_charge",
+  "confidence": "medium"
+ },
+ "cost_usd": 0.00028610000000000007,
+ "input_tokens": 2,
+ "output_tokens": 264,
+ "duration_ms": 1935,
+ "wall_ms": 3327,
+ "attempts": 1,
+ "key": "53a83a31da5204ec",
+ "rep": 0,
+ "prompt_sha256": "ddf21f6ebf68dfd66a4581c393227d6fc013fccaf29579b203b15f1ec3a5734d"
+}

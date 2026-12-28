@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "cash_withdrawal_charge",
+  "confidence": "medium"
+ },
+ "cost_usd": 0.0044929,
+ "input_tokens": 2,
+ "output_tokens": 153,
+ "duration_ms": 1617,
+ "wall_ms": 2952,
+ "attempts": 1,
+ "key": "6d30783fda54db20",
+ "rep": 0,
+ "prompt_sha256": "9e49c0b37a79efe50958feeaffd15858a053582b3a463b945d6b63d17118d0f1"
+}

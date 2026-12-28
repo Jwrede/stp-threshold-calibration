@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": "low",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "output": {
+  "process": "lost_or_stolen_card",
+  "confidence": "high"
+ },
+ "cost_usd": 0.0035889,
+ "input_tokens": 2,
+ "output_tokens": 83,
+ "duration_ms": 1273,
+ "wall_ms": 2809,
+ "attempts": 1,
+ "key": "5b686d8c902b5bf6",
+ "rep": 0,
+ "prompt_sha256": "fbe4e2cbd3fa0c20e0240cbaf2ba819d862c9f152c3048339433b89afa84c3f5"
+}
